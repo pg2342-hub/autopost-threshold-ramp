@@ -27,6 +27,7 @@
 .vscore span{display:block;color:var(--ink-2);font-size:13px;line-height:1.35;margin-top:4px}
 .gate{justify-self:end;display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 14px;border-radius:999px;font:500 13px/1 var(--mono);letter-spacing:.06em}
 .gate.go{background:var(--green-wash);color:var(--green)}
+.gate.watch{background:#f6ecd4;color:#7a5410}
 .gate.nogo{background:var(--ink);color:var(--paper)}
 .legend{display:flex;flex-wrap:wrap;gap:6px 20px;padding:14px 24px;border-top:1px solid var(--rule);color:var(--ink-2);font-size:13px}
 .legend span{display:inline-flex;align-items:center;gap:8px}
@@ -178,7 +179,7 @@ function verdict(){
  const rows=D.policyRows.map(v=>{
   const st=c3.map(r=>v.kind==='rule'?(r.rule_post?(r.rule_ok?'pass':'crit'):'fail'):status(r,v.t3run1,v.key));
   const cells=st.map((s,i)=>`<a class="cell ${s}" href="#p-${c3[i].id}" data-id="${c3[i].id}" aria-label="${esc(c3[i].payee)}: ${s==='pass'?'posted, right':s==='crit'?'posted, wrong':'sent to a person'}"></a>`).join('');
-  return `<div class="vrow"><div class="vwho"><b>${v.name}</b><span>${v.desc}</span></div><div class="strip s200" role="group" aria-label="${v.name}: every close 3 payment">${cells}</div><div class="vscore"><b>${pct(v.share)}</b><span>posted on its own<br>${v.wrong} wrong of ${v.auto}</span></div><span class="gate ${v.go?'go':'nogo'}">${v.go?'GO':'NO-GO'}</span></div>`}).join('');
+  return `<div class="vrow"><div class="vwho"><b>${v.name}</b><span>${v.desc}</span></div><div class="strip s200" role="group" aria-label="${v.name}: every close 3 payment">${cells}</div><div class="vscore"><b>${pct(v.share)}</b><span>posted on its own<br>${v.wrong} wrong of ${v.auto}</span></div><span class="gate ${v.go}">${{go:'GO',watch:'WATCH',nogo:'NO-GO'}[v.go]}</span></div>`}).join('');
  document.getElementById('vrows').innerHTML=rows;
  document.querySelectorAll('.cell').forEach(c=>c.addEventListener('click',e=>{closeSel='3';filt='all';renderTable();setTimeout(()=>{const r=document.getElementById('p-'+c.dataset.id);document.querySelectorAll('#cases tr.lit').forEach(x=>x.classList.remove('lit'));r&&r.classList.add('lit')},0)}));
 }
@@ -218,7 +219,7 @@ function renderTable(){
  document.getElementById('morenote').textContent=`${rows.length} payments shown. Answers are from run ${D.hr}; ${pct(D.stable)} of payments got the same account in all three runs.`;
 }
 function init(){
- document.getElementById('runlabel').textContent=`run ${D.hr}, the weakest of ${D.nruns}; GO needs all ${D.nruns} runs within the limit in closes 2 and 3`;
+ document.getElementById('runlabel').textContent=`run ${D.hr}, the weakest of ${D.nruns}; GO needs all ${D.nruns} runs within the limit in closes 2 and 3; WATCH means one run went over by a single posting`;
  document.getElementById('ramppoint').innerHTML=D.rampText;
  document.getElementById('rampnote').innerHTML=D.rampNote;
  document.getElementById('calpoint').innerHTML=D.calText;

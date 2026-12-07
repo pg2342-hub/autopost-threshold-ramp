@@ -21,12 +21,17 @@ def clean(s):
 
 
 def go(res, key):
+    """GO: every run within the limit in closes 2 and 3. WATCH: only one run-close over, by a single posting.
+    NO-GO: anything worse."""
     t = res["target_error"]
+    over = []
     for run in res["runs"]:
         for c in run["ramps"][key][1:]:
             if c["auto"] and c["wrong"] > t * c["auto"]:
-                return False
-    return True
+                over.append(c["wrong"] - int(t * c["auto"]))
+    if not over:
+        return "go"
+    return "watch" if len(over) == 1 and over[0] == 1 else "nogo"
 
 
 def main():
@@ -34,11 +39,11 @@ def main():
     prep = res["prep"]
     S = res["summary"]
     agents_go = {k: go(res, k) for k in SHORT}
-    pool = [k for k in SHORT if agents_go[k]] or list(SHORT)
+    pool = [k for k in SHORT if agents_go[k] == "go"] or [k for k in SHORT if agents_go[k] == "watch"] or list(SHORT)
     rec = max(pool, key=lambda k: (S[k][2]["auto_min"], -S[k][2]["wrong_max"]))
-    # Headline run: the weakest run for the recommended policy (fewest auto-posted in close 3, then most wrong).
-    hr = min(range(len(res["runs"])), key=lambda i: (res["runs"][i]["ramps"][rec][2]["auto"],
-                                                       -res["runs"][i]["ramps"][rec][2]["wrong"]))
+    # Headline run: the weakest run for the recommended policy (most wrong in close 3, then fewest auto-posted).
+    hr = min(range(len(res["runs"])), key=lambda i: (-res["runs"][i]["ramps"][rec][2]["wrong"],
+                                                       res["runs"][i]["ramps"][rec][2]["auto"]))
     r1 = res["runs"][hr]
     rows = []
     for k in SHORT:
@@ -50,7 +55,7 @@ def main():
     rb_ok = all(c["wrong"] <= res["target_error"] * c["auto"] for c in res["rule_baseline"][1:] if c["auto"])
     rows.append({"key": "rule", "kind": "rule", "name": "Rule, no model",
                  "desc": "Post to the payee's usual account when it took 90% of 3 or more past payments",
-                 "share": b["auto_share"], "auto": b["auto"], "wrong": b["wrong"], "go": rb_ok})
+                 "share": b["auto_share"], "auto": b["auto"], "wrong": b["wrong"], "go": "go" if rb_ok else "nogo"})
     # pooled calibration across runs
     cal = []
     for i, bn in enumerate(r1["calibration"]):
