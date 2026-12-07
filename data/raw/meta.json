@@ -1,0 +1,67 @@
+{
+ "agency_code": "846",
+ "fiscal_year": 2025,
+ "months": {
+  "2024-07": {
+   "rows": 6079,
+   "api_total": 6079,
+   "mode": "issue_date range"
+  },
+  "2024-08": {
+   "rows": 5482,
+   "api_total": 5482,
+   "mode": "issue_date range"
+  },
+  "2024-09": {
+   "rows": 3847,
+   "api_total": 3847,
+   "mode": "issue_date range"
+  },
+  "2024-10": {
+   "rows": 4140,
+   "api_total": 4140,
+   "mode": "issue_date range"
+  },
+  "2024-11": {
+   "rows": 3765,
+   "api_total": 3765,
+   "mode": "issue_date range"
+  },
+  "2024-12": {
+   "rows": 3857,
+   "api_total": 3857,
+   "mode": "issue_date range"
+  },
+  "2025-01": {
+   "rows": 3698,
+   "api_total": 3698,
+   "mode": "issue_date range"
+  },
+  "2025-02": {
+   "rows": 3874,
+   "api_total": 3874,
+   "mode": "issue_date range"
+  },
+  "2025-03": {
+   "rows": 4230,
+   "api_total": 4230,
+   "mode": "issue_date range"
+  },
+  "2025-04": {
+   "rows": 3883,
+   "api_total": 3883,
+   "mode": "issue_date range"
+  },
+  "2025-05": {
+   "rows": 4040,
+   "api_total": 4040,
+   "mode": "issue_date range"
+  },
+  "2025-06": {
+   "rows": 4460,
+   "api_total": 4460,
+   "mode": "issue_date range"
+  }
+ },
+ "fetched_at": "2026-12-07"
+}

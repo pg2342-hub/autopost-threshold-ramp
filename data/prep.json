@@ -1,0 +1,34 @@
+{
+ "coa_coverage": 0.954,
+ "closes": {
+  "2025-04": {
+   "payments_in_month": 2690,
+   "in_chart": 2568,
+   "outside_chart": 122,
+   "sampled": 200
+  },
+  "2025-05": {
+   "payments_in_month": 2666,
+   "in_chart": 2559,
+   "outside_chart": 107,
+   "sampled": 200
+  },
+  "2025-06": {
+   "payments_in_month": 2977,
+   "in_chart": 2760,
+   "outside_chart": 217,
+   "sampled": 200
+  }
+ },
+ "history_payments": 24545,
+ "accounts": 20,
+ "cases": 600,
+ "new_vendor_cases": 30,
+ "leak_cases": 4,
+ "leak_ids": [
+  "2025-05-190",
+  "2025-05-191",
+  "2025-05-192",
+  "2025-06-038"
+ ]
+}
