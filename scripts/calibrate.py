@@ -57,16 +57,20 @@ def main():
                            "wrong_max": max(c["wrong"] for c in cl), "n": cl[0]["n"],
                            "review_hours_max": max(c["review_hours"] for c in cl)})
         summary[p] = closes
-    # One table for the page: run 1's answer for each payment, plus whether all runs agreed.
+    # One table for the page: every run's answer for each payment.
     table = []
-    first = R.rows_for(cases, runs[0]["results"])
-    picks = [{r["id"]: r["pick"] for r in R.rows_for(cases, run["results"])} for run in runs]
-    for c, r in zip(cases, first):
+    all_rows = [{r["id"]: r for r in R.rows_for(cases, run["results"])} for run in runs]
+    for c in cases:
+        rs = [ar[c["id"]] for ar in all_rows]
+        u, n = rs[0]["usual"], c["vendor_history_n"]
+        rule_post = bool(u) and n >= 3 and c["vendor_history"][u] / n >= 0.9
         table.append({"id": c["id"], "close": c["close"], "payee": c["payee_name"], "amount": c["amount"],
-                      "purpose": c["contract_purpose"], "truth": c["expense_category"], "pick": r["pick"],
-                      "conf": r["conf"], "usual": r["usual"], "new": r["new_vendor"], "ok": r["correct"],
-                      "reason": runs[0]["results"].get(c["id"], {}).get("reason", ""),
-                      "stable": len({p[c["id"]] for p in picks}) == 1})
+                      "purpose": c["contract_purpose"], "truth": c["expense_category"], "usual": u,
+                      "new": not n, "rule_post": rule_post, "rule_ok": rule_post and u == c["expense_category"],
+                      "picks": [r["pick"] for r in rs], "confs": [r["conf"] for r in rs],
+                      "oks": [r["correct"] for r in rs],
+                      "reasons": [run["results"].get(c["id"], {}).get("reason", "") for run in runs],
+                      "stable": len({r["pick"] for r in rs}) == 1})
     out = {"agency": C.AGENCY_NAME, "fiscal_year": C.FISCAL_YEAR, "closes": C.CLOSES, "model": runs[0]["model"],
            "effort": runs[0]["effort"], "target_error": C.TARGET_ERROR, "min_auto": C.MIN_AUTO,
            "review_minutes": C.REVIEW_MINUTES, "prep": prep, "runs": per_run, "summary": summary,
