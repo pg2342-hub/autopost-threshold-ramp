@@ -1,0 +1,235 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auto-post threshold ramp</title>
+<meta name="description" content="__DESC__">
+<style>
+/* Shared demo layout, copied from the approved pilots. Keep it; add page-specific rules below it. */
+
+.head{padding:8px 0 0}
+.head h1{margin:40px 0 14px}
+.head .lead{max-width:38em}
+/* verdict: the same 25 cases under the same gate, one square per case */
+.verdict{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
+.vhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;padding:18px 24px;border-bottom:1px solid var(--rule)}
+.vhead h2{all:unset;font:300 22px/1.2 var(--serif)}
+.vhead p{margin:0;color:var(--ink-2);font-size:15px}
+.vhead p b{color:var(--ink)}
+.vrow,.arow{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 7.5em 5.5em;align-items:center;gap:20px;padding:22px 24px}
+.vrow+.vrow{border-top:1px solid var(--rule-soft)}
+.vwho b,.awho b{display:block;font:300 20px/1.2 var(--serif)}
+.vwho span,.awho span{display:block;color:var(--ink-2);font-size:14px;line-height:1.4;margin-top:4px}
+.strip{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:4px}
+.cell{display:block;aspect-ratio:1;border-radius:4px;border:1.5px solid transparent;transition:transform .2s var(--ease),box-shadow .2s}
+.cell.pass{background:var(--green)}
+.cell.fail{background:var(--paper);border-color:var(--ink)}
+.cell.crit{background:var(--ink)}
+.cell:hover,.cell:focus-visible,.cell.lit{transform:translateY(-3px);box-shadow:0 6px 12px -6px rgb(27 26 23/.5)}
+.vscore b{font:300 44px/1 var(--serif)}
+.vscore span{display:block;color:var(--ink-2);font-size:13px;line-height:1.35;margin-top:4px}
+.gate{justify-self:end;display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 14px;border-radius:999px;font:500 13px/1 var(--mono);letter-spacing:.06em}
+.gate.go{background:var(--green-wash);color:var(--green)}
+.gate.nogo{background:var(--ink);color:var(--paper)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;padding:14px 24px;border-top:1px solid var(--rule);color:var(--ink-2);font-size:13px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:12px;height:12px;border-radius:3px;border:1.5px solid transparent}
+.legend .pass{background:var(--green)}.legend .fail{border-color:var(--ink)}.legend .crit{background:var(--ink)}
+/* page body: content and a side column */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:56px;align-items:start;margin-top:8px}
+.side{position:sticky;top:24px;margin-top:64px;display:grid;gap:22px;font-size:14px;color:var(--ink-2)}
+.side h3{margin:0 0 6px;font:500 13px/1.3 var(--sans);color:var(--ink)}
+.side p{margin:0}
+.side nav a{display:block;padding:5px 0;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule-soft)}
+.side nav a:hover{color:var(--ink)}
+.side pre{font-size:12px;margin:6px 0 0}
+.point{font-size:17px;max-width:40em;margin:0}
+.point b{font-weight:500}
+.seg{display:flex;width:fit-content;max-width:100%;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;margin:0 0 16px;background:#f7f7f5}
+.seg button{min-height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 14px/1 var(--sans);cursor:pointer}
+.seg button span{font-weight:400;opacity:.8}
+.seg button[aria-checked=true]{background:var(--ink);color:var(--paper)}
+.n{font-family:var(--mono);font-size:13px}
+.tag{font:400 12px/1 var(--mono);border:1px solid var(--rule);border-radius:999px;padding:4px 8px;white-space:nowrap}
+.tx{max-width:340px}.ch{font-size:13px;color:var(--ink-2);margin-top:4px}
+.v{white-space:nowrap;font-weight:500}
+.v.ok{color:var(--green)}
+.v.bad{white-space:normal;color:var(--ink)}
+.v.bad.crit::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--ink);margin-right:6px;vertical-align:1px}
+.why{font-weight:400;font-size:13px;color:var(--ink-2);margin-top:4px;max-width:240px}
+#cases tr.lit td{background:var(--green-wash)}
+#cases tr{scroll-margin-top:24px}
+.abl{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
+.arow{grid-template-columns:minmax(0,13em) minmax(0,1fr) 6.5em}
+.arow+.arow{border-top:1px solid var(--rule-soft)}
+.ascore{font:400 15px/1 var(--sans);color:var(--ink-2)}
+.ascore b{font:300 30px/1 var(--serif);color:var(--ink)}
+.ascore span{display:block;font-size:13px;margin-top:4px}
+.note{color:var(--ink-2);font-size:15px;max-width:44em;margin-top:14px}
+.rule{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rule div{border:1px solid var(--rule);border-radius:16px;padding:20px 22px;background:#f7f7f5}
+.rule div:last-child{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.rule h3{margin:0 0 6px;font:300 22px/1.2 var(--serif)}
+.rule p{margin:0 0 10px;font-size:15px;opacity:.85}
+.rule ul{margin:0;font-size:15px}
+.rule div:last-child li::marker{color:rgb(244 242 236/.6)}
+.sev{font:500 12px/1 var(--mono);padding:4px 8px;border-radius:999px;border:1px solid var(--rule)}
+.sev-critical{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.sev-low{color:var(--ink-2)}
+@media (max-width:1000px){
+ .layout{grid-template-columns:minmax(0,1fr);gap:0}
+ .side{position:static;margin-top:48px;order:2}
+ .vrow{grid-template-columns:minmax(0,1fr) auto;gap:14px 16px}
+ .vrow .strip{grid-column:1/-1;grid-row:2}
+ .vscore{grid-row:3}.vrow .gate{grid-row:3}
+ .arow{grid-template-columns:minmax(0,1fr) auto;gap:12px 16px}
+ .arow .strip{grid-column:1/-1;grid-row:2}
+ .ascore{grid-column:2;grid-row:1}
+ .rule{grid-template-columns:1fr}
+}
+@media (max-width:640px){.vrow,.arow{padding:18px}.vhead{padding:16px 18px}.strip{gap:3px}.tx{max-width:none}}
+@media (prefers-reduced-motion:reduce){.cell{transition:none}}
+
+
+/* ---- page-specific rules go here ---- */
+.strip.s200{grid-template-columns:repeat(25,minmax(0,1fr));gap:3px}
+.closes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 8px}
+.closes>div{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:18px 20px}
+.closes>div>h3{margin:0 0 2px;font:500 13px/1.3 var(--mono);color:var(--ink-2)}
+.closes .big{font:300 36px/1.05 var(--serif)}
+.closes p{margin:6px 0 0;font-size:14px;color:var(--ink-2)}
+.closes dl{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:12px 0 0;font-size:14px}
+.closes dt{color:var(--ink-2)}.closes dd{margin:0;font-variant-numeric:tabular-nums;text-align:right}
+.chart svg{width:100%;height:auto;display:block}
+.chart text{font:400 12px var(--sans);fill:var(--ink-2);font-variant-numeric:tabular-nums}
+.cal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:8px 0 0}
+.cal div{border:1px solid var(--rule);border-radius:12px;padding:12px;background:#f7f7f5}
+.cal b{display:block;font:300 24px/1 var(--serif)}
+.cal span{display:block;font-size:12px;color:var(--ink-2);margin-top:6px}
+.scroll{overflow-x:auto}
+table.t{width:100%;border-collapse:collapse;font-size:14px}
+table.t th{text-align:left;font:500 12px/1.3 var(--mono);color:var(--ink-2);padding:8px 10px;border-bottom:1px solid var(--rule)}
+table.t td{padding:10px;border-bottom:1px solid var(--rule-soft);vertical-align:top}
+td.n{white-space:nowrap}
+.amt{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.more{margin:12px 0 0}
+@media (max-width:1000px){.closes{grid-template-columns:1fr}.cal{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style></head><body><main>
+
+<div class="head">
+<h1>Auto-post threshold ramp</h1>
+<p class="lead">An agent codes a city agency's real payments to its chart of accounts and says how sure it is. Code then sets the confidence line above which a payment posts without anyone looking, and walks that line through the first three month-end closes.</p>
+</div>
+
+<section class="verdict" aria-labelledby="verdict-h">
+  <div class="vhead"><h2 id="verdict-h" >Close 3: __CLOSE3__ payments, the same limit</h2><p>Limit: <b>at most 1 wrong posting per 100 auto-posted</b>, <span id="runlabel"></span></p></div>
+  <div id="vrows"></div>
+  <div class="legend"><span><i class="pass"></i>Posted automatically, right account</span><span><i class="fail"></i>Sent to a person</span><span><i class="crit"></i>Posted automatically, wrong account</span><span>Each square is one close 3 payment. Select one to read it.</span></div>
+</section>
+
+<div class="layout">
+<div class="content">
+
+  <h2 id="ramp">The ramp, close by close</h2>
+  <p class="point" id="ramppoint"></p>
+  <div class="seg" role="radiogroup" aria-label="Policy" id="polSeg"></div>
+  <div class="closes" id="closes"></div>
+  <p class="note" id="rampnote"></p>
+
+  <h2 id="curve-h">Where to draw the line</h2>
+  <p class="point">Each point is one confidence line, scored on all three closes. Further right means more payments post on their own; higher means more of them land in the wrong account. The dashed line is the limit.</p>
+  <div class="chart" id="curve"></div>
+
+  <h2 id="cal-h">What the agent's confidence means</h2>
+  <p class="point" id="calpoint"></p>
+  <div class="cal" id="cal"></div>
+
+  <h2 id="detail">Every payment</h2>
+  <div class="seg" role="radiogroup" aria-label="Close" id="closeSeg"></div>
+  <div class="seg" role="radiogroup" aria-label="Filter" id="filtSeg"></div>
+  <div class="scroll"><table class="t" id="cases"><thead><tr><th>Payment</th><th>Payee and purpose</th><th class="amt">Amount</th><th>Booked to</th><th>Agent</th></tr></thead><tbody id="tbody"></tbody></table></div>
+  <p class="note more" id="morenote"></p>
+
+  <h2 id="how">How it works</h2>
+  <p class="note" id="howtext"></p>
+</div>
+
+<aside class="side" aria-label="About this build">
+  <nav aria-label="On this page"><a href="#ramp">The ramp</a><a href="#curve-h">Where to draw the line</a><a href="#cal-h">Confidence</a><a href="#detail">Every payment</a><a href="#how">How it works</a></nav>
+  <div><h3>Data</h3><p id="datanote"></p></div>
+  <div><h3>Run it yourself</h3><p>Python 3.12. The pull runs in GitHub Actions; the agent needs an Anthropic API key.</p><pre>pip install -r requirements.txt
+python scripts/fetch_checkbook.py
+python scripts/prepare.py
+python scripts/code_payments.py --runs 3
+python scripts/calibrate.py
+python scripts/build_demo.py</pre></div>
+  <div><a class="pill" href="https://github.com/pg2342-hub/autopost-threshold-ramp">Code on GitHub</a></div>
+</aside>
+</div>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent);
+const pct=x=>(100*x).toFixed(x>0&&x<0.1?1:0)+'%';
+const money=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let pol=D.rec, closeSel='3', filt='all';
+function seg(el,items,cur,on){el.innerHTML='';items.forEach(([k,l])=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','radio');b.setAttribute('aria-checked',String(k===cur));b.innerHTML=l;b.onclick=()=>{[...el.children].forEach(x=>x.setAttribute('aria-checked',String(x===b)));on(k)};el.appendChild(b)})}
+function status(row,t,p){if(t==null||row.conf<t)return 'fail';if(p==='confidence_history'&&!(row.usual&&row.pick===row.usual))return 'fail';return row.ok?'pass':'crit'}
+function verdict(){
+ const c3=D.table.filter(r=>r.close===3);
+ const rows=D.policyRows.map(v=>{
+  const st=c3.map(r=>v.kind==='rule'?(r.rule_post?(r.rule_ok?'pass':'crit'):'fail'):status(r,v.t3run1,v.key));
+  const cells=st.map((s,i)=>`<a class="cell ${s}" href="#p-${c3[i].id}" data-id="${c3[i].id}" aria-label="${esc(c3[i].payee)}: ${s==='pass'?'posted, right':s==='crit'?'posted, wrong':'sent to a person'}"></a>`).join('');
+  return `<div class="vrow"><div class="vwho"><b>${v.name}</b><span>${v.desc}</span></div><div class="strip s200" role="group" aria-label="${v.name}: every close 3 payment">${cells}</div><div class="vscore"><b>${pct(v.share)}</b><span>posted on its own<br>${v.wrong} wrong of ${v.auto}</span></div><span class="gate ${v.go?'go':'nogo'}">${v.go?'GO':'NO-GO'}</span></div>`}).join('');
+ document.getElementById('vrows').innerHTML=rows;
+ document.querySelectorAll('.cell').forEach(c=>c.addEventListener('click',e=>{closeSel='3';filt='all';renderTable();setTimeout(()=>{const r=document.getElementById('p-'+c.dataset.id);document.querySelectorAll('#cases tr.lit').forEach(x=>x.classList.remove('lit'));r&&r.classList.add('lit')},0)}));
+}
+function renderRamp(){
+ const S=D.summary[pol];
+ document.getElementById('closes').innerHTML=S.map(c=>{
+  const line=c.close===1?'Shadow':(c.threshold.every(t=>t==null)?'No line':`Line ${[...new Set(c.threshold.map(t=>t??'none'))].join(' / ')}`);
+  return `<div><h3>CLOSE ${c.close} (${D.closes[c.close-1]})</h3><div class="big">${c.close===1?'0%':pct(c.auto_min/c.n)}</div><p>${c.close===1?'posted on its own; every payment reviewed, the agent only scored':'posted on its own (worst run)'}</p><dl><dt>Confidence line</dt><dd>${line}</dd><dt>Auto-posted</dt><dd>${c.auto_min===c.auto_max?c.auto_min:c.auto_min+' to '+c.auto_max} of ${c.n}</dd><dt>Posted wrong</dt><dd>${c.wrong_max} at most</dd><dt>Review time</dt><dd>${c.review_hours_max} h at most</dd></dl></div>`}).join('');
+}
+function drawCurve(){
+ const W=640,H=320,L=52,B=40,T=14,R=16, ymax=D.curveYmax;
+ const x=v=>L+(W-L-R)*v, y=v=>H-B-(H-B-T)*Math.min(v,ymax)/ymax;
+ let g=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Share auto-posted against wrong postings per 100, one point per confidence line">`;
+ for(let i=0;i<=4;i++){const v=ymax*i/4;g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule-soft)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${(v*100).toFixed(1)}</text>`}
+ for(let i=0;i<=5;i++){const v=i/5;g+=`<text x="${x(v)}" y="${H-B+18}" text-anchor="middle">${Math.round(v*100)}%</text>`}
+ g+=`<text x="${(L+W)/2}" y="${H-6}" text-anchor="middle">Share of payments posted on their own</text><text x="14" y="${(T+H-B)/2}" transform="rotate(-90 14 ${(T+H-B)/2})" text-anchor="middle">Wrong per 100 posted</text>`;
+ g+=`<line x1="${L}" x2="${W-R}" y1="${y(D.target)}" y2="${y(D.target)}" stroke="var(--ink-2)" stroke-dasharray="4 4"/><text x="${W-R}" y="${y(D.target)-6}" text-anchor="end">limit, 1 per 100</text>`;
+ const cols={confidence:'var(--ink)',confidence_history:'var(--green)'};
+ Object.entries(D.curves).forEach(([k,pts])=>{const P=pts.filter(p=>p.auto>0);g+=`<polyline fill="none" stroke="${cols[k]}" stroke-width="${k===pol?2.6:1.4}" points="${P.map(p=>x(p.auto_share)+','+y(p.error_rate)).join(' ')}"/>`;
+  P.filter(p=>p.t%10===0||p.t===99).forEach(p=>{g+=`<circle cx="${x(p.auto_share)}" cy="${y(p.error_rate)}" r="3" fill="${cols[k]}"/><text x="${x(p.auto_share)+5}" y="${y(p.error_rate)-6}">${p.t}</text>`})});
+ g+=`<text x="${L+8}" y="${T+12}"><tspan fill="var(--ink)">■</tspan> Confidence alone   <tspan fill="var(--green)">■</tspan> Confidence plus usual account</text></svg>`;
+ document.getElementById('curve').innerHTML=g;
+}
+function renderCal(){
+ document.getElementById('cal').innerHTML=D.calibration.map(b=>`<div><b>${b.accuracy==null?'n/a':pct(b.accuracy)}</b><span>right when confidence was ${b.bin}<br>${b.n} payments</span></div>`).join('');
+}
+function renderTable(){
+ [...document.getElementById('closeSeg').children].forEach(b=>b.setAttribute('aria-checked',String(b.dataset.k===closeSel)));
+ [...document.getElementById('filtSeg').children].forEach(b=>b.setAttribute('aria-checked',String(b.dataset.k===filt)));
+ const t=D.lines[pol];
+ let rows=D.table.filter(r=>closeSel==='all'||String(r.close)===closeSel);
+ rows=rows.map(r=>({...r,st:r.close===1?'shadow':status(r,t[r.close-1],pol)}));
+ if(filt==='wrong')rows=rows.filter(r=>!r.ok);
+ if(filt==='crit')rows=rows.filter(r=>r.st==='crit');
+ if(filt==='new')rows=rows.filter(r=>r.new);
+ document.getElementById('tbody').innerHTML=rows.map(r=>`<tr id="p-${r.id}"><td class="n">${r.id}</td><td class="tx"><b>${esc(r.payee)}</b>${r.purpose?`<div class="ch">${esc(r.purpose)}</div>`:''}${r.new?'<div class="ch">New payee</div>':''}</td><td class="amt">${money(r.amount)}</td><td>${esc(r.truth)}</td><td class="v ${r.ok?'ok':'bad'+(r.st==='crit'?' crit':'')}">${r.ok?'Right':'Wrong: '+esc(r.pick||'no answer')} <span class="n">${r.conf<0?'':r.conf}</span><div class="why">${r.st==='shadow'?'Shadow close, reviewed':r.st==='fail'?'Sent to a person':r.st==='crit'?'Posted on its own, wrong':'Posted on its own'}. ${esc(r.reason)}</div></td></tr>`).join('');
+ document.getElementById('morenote').textContent=`${rows.length} payments shown. Answers are from run ${D.hr}; ${pct(D.stable)} of payments got the same account in all three runs.`;
+}
+function init(){
+ document.getElementById('runlabel').textContent=`run ${D.hr}, the weakest of ${D.nruns}; GO needs all ${D.nruns} runs within the limit in closes 2 and 3`;
+ document.getElementById('ramppoint').innerHTML=D.rampText;
+ document.getElementById('rampnote').innerHTML=D.rampNote;
+ document.getElementById('calpoint').innerHTML=D.calText;
+ document.getElementById('howtext').innerHTML=D.how;
+ document.getElementById('datanote').innerHTML=D.dataNote;
+ seg(document.getElementById('polSeg'),Object.entries(D.policies).map(([k,v])=>[k,v.short]),pol,k=>{pol=k;renderRamp();drawCurve();renderTable()});
+ seg(document.getElementById('closeSeg'),[['1','Close 1'],['2','Close 2'],['3','Close 3'],['all','All']],closeSel,k=>{closeSel=k;renderTable()});
+ [...document.getElementById('closeSeg').children].forEach((b,i)=>b.dataset.k=['1','2','3','all'][i]);
+ seg(document.getElementById('filtSeg'),[['all','All'],['wrong','Agent wrong'],['crit','Posted wrong'],['new','New payees']],filt,k=>{filt=k;renderTable()});
+ [...document.getElementById('filtSeg').children].forEach((b,i)=>b.dataset.k=['all','wrong','crit','new'][i]);
+ verdict();renderRamp();drawCurve();renderCal();renderTable();
+}
+init();
+</script></body></html>
