@@ -1,0 +1,3014 @@
+{
+ "prompt": "b85fabb25a14",
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "usage": {
+  "input_tokens": 116721,
+  "output_tokens": 57055,
+  "cache_read_input_tokens": 804457,
+  "cache_creation_input_tokens": 1343
+ },
+ "cost_usd": 0.8878,
+ "results": {
+  "2025-05-090": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 72,
+   "reason": "All 21 prior payments from this party/event vendor went to Contractual Services General, though the 'materials' purpose leaves some chance it is booked as supplies."
+  },
+  "2025-06-186": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "About 83% of this electric motor supplier's 662 prior payments went to Maintenance Supplies, and a small $879 maintenance-department purchase fits that pattern, though Equipment General remains a possibility."
+  },
+  "2025-05-080": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 95,
+   "reason": "A large capital contract payment for playground reconstruction from a construction payee whose history is overwhelmingly IOTB Construction."
+  },
+  "2025-04-166": {
+   "account": "DESIGN-CONSULTANT-IOTB",
+   "confidence": 55,
+   "reason": "Capital contract payee with history mostly booked to DESIGN-CONSULTANT-IOTB (4 of 6), though the mixed history and missing purpose limit certainty."
+  },
+  "2025-05-178": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations have overwhelmingly (~85%) been booked to Maintenance Supplies, with a minority spread across general supplies, cleaning supplies and equipment."
+  },
+  "2025-04-182": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 88,
+   "reason": "Payee's history is overwhelmingly booked to Maintenance Supplies (95 of 103), and this small supplies-and-equipment contract payment fits that pattern."
+  },
+  "2025-06-034": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 88,
+   "reason": "The payee's history is strongly concentrated in MAINT & REP GENERAL (28 of 29 payments), and this small Maintenance & Operations contract payment fits that pattern."
+  },
+  "2025-05-069": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 88,
+   "reason": "This payee's history is almost entirely Maintenance Supplies (20 of 21 payments), and a small horticulture supplies purchase under M&O fits that account."
+  },
+  "2025-06-048": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 88,
+   "reason": "SID Tool Co (MSC Industrial) payments have overwhelmingly been booked to Maintenance Supplies (257 of 265), and this small tool/supply purchase fits that pattern."
+  },
+  "2025-04-144": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "Staples payments have been booked almost exclusively (790 of 794) to SUPPLIES + MATERIALS - GENERAL, and this small office-supply purchase fits that pattern."
+  },
+  "2025-06-181": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 88,
+   "reason": "The contract is for continued rental of an office trailer, and this payee's history is mostly booked to RENTALS OF MISC.EQUIP (39 of 44 payments)."
+  },
+  "2025-04-028": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 60,
+   "reason": "The payee's only prior payment was booked to Maintenance Supplies, and athletic field materials fit that account, but a single payment of history and the Contracts spending type leave room for a services or repair account."
+  },
+  "2025-04-055": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 72,
+   "reason": "A hardware and paint vendor whose earlier payments went mostly to Maintenance Supplies (141 of 186), and paint supplies fit that account, though the kitchen appliances in the purpose could push it to General Supplies or Equipment."
+  },
+  "2025-06-200": {
+   "account": "DESIGN-CONSULTANT-IOTB",
+   "confidence": 40,
+   "reason": "This is a capital engineering design services contract with a design consultant, which fits DESIGN-CONSULTANT-IOTB, though the payee's history also leans heavily toward CONSTRUCTION-BUILDINGS."
+  },
+  "2025-06-072": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly book to Maintenance Supplies (about 84% of 6,076 prior payments), though the history is mixed enough to leave some doubt."
+  },
+  "2025-06-198": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 55,
+   "reason": "Capital contract for reconstruction of windows and doors of a building suggests CONSTRUCTION-BUILDINGS, though the payee's history is split with IOTB CONSTRUCTION."
+  },
+  "2025-06-002": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "This payee's history is mostly Maintenance Supplies (548 of 662 payments), and a small $71.40 purchase looks like parts rather than equipment, though Equipment General remains a possibility."
+  },
+  "2025-05-164": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 72,
+   "reason": "The payee's history is dominated by SUPPLIES + MATERIALS - GENERAL (163 of 216 payments), though a meaningful share went to MAINTENANCE SUPPLIES and other supply accounts."
+  },
+  "2025-04-070": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 649 prior payments to this oil vendor were booked to Motor Vehicle Fuel, and this routine contract payment fits that pattern."
+  },
+  "2025-04-030": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 70,
+   "reason": "This payee's history is mostly MAINT & REP GENERAL (79 of 110 payments, the rest to CONTRACTUAL SERVICES GENERAL), and with no contract purpose given there is nothing to tip it the other way."
+  },
+  "2025-06-029": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 95,
+   "reason": "United Rentals is an equipment rental company, and all 39 of its earlier payments were booked to Rentals of Misc. Equipment."
+  },
+  "2025-04-177": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations were overwhelmingly booked to Maintenance Supplies (about 86% of 4,821 prior payments), though the mixed history leaves some uncertainty."
+  },
+  "2025-04-083": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 97,
+   "reason": "The payee's 402 earlier payments all went to Supplies + Materials - General, and arts and craft supplies for recreation fit that account."
+  },
+  "2025-05-120": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments overwhelmingly go to Maintenance Supplies (about 85% of 5,500 prior payments), and a small $29.70 purchase fits that pattern, though some do land in general or cleaning supplies."
+  },
+  "2025-06-074": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 84% of 6,076 prior payments), though some went to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-05-169": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 86,
+   "reason": "About 90% of this payee's 225 prior payments were booked to Maintenance Supplies, and this small M&O payment fits that pattern."
+  },
+  "2025-04-178": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly (about 86%) book to Maintenance Supplies, and this small contract payment fits that pattern."
+  },
+  "2025-06-054": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 85,
+   "reason": "The payment is from the OTPS department under a discretionary award services contract, and most of this payee's history (19 of 24 payments) was booked to Contractual Services General."
+  },
+  "2025-05-152": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Call-A-Head is a portable toilet rental vendor, and all 768 of its prior payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-04-119": {
+   "account": "FUEL OIL",
+   "confidence": 97,
+   "reason": "Sprague is a fuel oil supplier and all 433 prior payments from this payee were booked to FUEL OIL."
+  },
+  "2025-05-161": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 90,
+   "reason": "The contract is for maintenance and repair of Precor exercise equipment, and 33 of this payee's 35 prior payments were booked to MAINT & REP GENERAL."
+  },
+  "2025-05-170": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 60,
+   "reason": "Sports court coating paints and materials bought by Maintenance & Operations are most typically booked to maintenance supplies, though general supplies is plausible for a new payee."
+  },
+  "2025-04-133": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 649 prior payments to this oil company were booked to Motor Vehicle Fuel, and this small contract payment fits that pattern."
+  },
+  "2025-06-141": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations have mostly been booked to Maintenance Supplies (about 84% of 6,076 earlier payments), though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-04-126": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 86% of 4,821 prior payments), though some go to general supplies, cleaning supplies or equipment."
+  },
+  "2025-05-103": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 60,
+   "reason": "Capital contract spending type and the redacted payee's history dominated by IOTB Construction (101 of 173) point to IOTB Construction, though the mixed history and small amount limit confidence."
+  },
+  "2025-06-086": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 82,
+   "reason": "A discretionary award contract paid from the OTPS maintenance budget matches the payee's dominant history in Contractual Services General (19 of 24 payments), though 5 earlier payments went to Capital Purchased Equipment."
+  },
+  "2025-06-075": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 84% of 6,076 prior payments), though some went to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-06-042": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "Grainger payments from maintenance & operations overwhelmingly book to Maintenance Supplies (about 84% of 6,076 prior payments), though some go to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-06-142": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly book to Maintenance Supplies (about 84% of 6,076 prior payments), and a small $17 contract purchase fits that pattern."
+  },
+  "2025-05-105": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 50,
+   "reason": "This is a capital reconstruction of a pier and waterfront walk, which is infrastructure (IOTB) rather than a building, though NYCEDC's history is mixed and most often booked to CONSTRUCTION-BUILDINGS."
+  },
+  "2025-06-131": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 88,
+   "reason": "Payee's 11 prior payments all went to Contractual Services General, and this compost-training contract for GreenThumb (not a City-employee program) fits the same account."
+  },
+  "2025-05-014": {
+   "account": "DESIGN-CONSULTANT-IOTB",
+   "confidence": 88,
+   "reason": "Landscape architecture design services under a capital contract from a payee whose history is predominantly DESIGN-CONSULTANT-IOTB, and the amount is too large to be prompt payment interest."
+  },
+  "2025-05-138": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Call-A-Head is a portable toilet rental vendor, and all 768 of its earlier payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-06-174": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 96,
+   "reason": "Canon copier contract payments have gone to Rentals of Misc. Equip in 706 of 708 prior cases, and this small contract payment fits that pattern."
+  },
+  "2025-04-187": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 85,
+   "reason": "SiteOne's history is mostly SUPPLIES + MATERIALS - GENERAL (84 of 91), and topsoil for GreenThumb fits that pattern, though a minority of its payments went to MAINTENANCE SUPPLIES."
+  },
+  "2025-05-125": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 86,
+   "reason": "This is a capital construction contract for the Bayside Marina reconstruction, and 26 of the payee's 29 earlier payments went to IOTB Construction; the small round amount leaves some chance it is prompt payment interest."
+  },
+  "2025-06-104": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 78,
+   "reason": "Grainger payments are overwhelmingly booked to Maintenance Supplies (about 84% of 6,076), though the Design & Engineering department and the mixed history leave some chance of General Supplies or Equipment."
+  },
+  "2025-05-139": {
+   "account": "DESIGN-CONSULTANT-IOTB",
+   "confidence": 50,
+   "reason": "A large capital architecture design payment is not prompt payment interest, so it falls to a design-consultant account; history is split between IOTB and Buildings, and IOTB is the more common of the two overall."
+  },
+  "2025-06-123": {
+   "account": "FUEL OIL",
+   "confidence": 97,
+   "reason": "Sprague is a fuel supplier, and all 568 of its earlier payments were booked to FUEL OIL."
+  },
+  "2025-04-065": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "About 86% of Grainger's 4,821 prior payments were booked to Maintenance Supplies, and a small M&O payment with no stated purpose fits that pattern, though some went to general or cleaning supplies."
+  },
+  "2025-04-064": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 85,
+   "reason": "WW Grainger payments from Maint & Operations are overwhelmingly booked to Maintenance Supplies (about 86% of 4,821 prior payments), and a small $38.82 purchase fits that pattern."
+  },
+  "2025-05-048": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Call-A-Head is a portable toilet rental vendor, and all 768 of its earlier payments were booked to Rentals of Misc. Equip."
+  },
+  "2025-04-171": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has 790 of its 794 prior payments booked to SUPPLIES + MATERIALS - GENERAL, and this small office-supply payment fits that pattern."
+  },
+  "2025-06-051": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has 1136 of its 1140 prior payments booked to general supplies, and this small office-supply purchase fits that pattern."
+  },
+  "2025-05-104": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 55,
+   "reason": "The contract is the reconstruction of a pavilion building, and this payee's history leans most toward CONSTRUCTION-BUILDINGS, but the payee is mixed across construction and design accounts."
+  },
+  "2025-05-085": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 93,
+   "reason": "All 30 prior payments to this payee went to IOTB CONSTRUCTION, and this is a capital contract payment consistent with that pattern."
+  },
+  "2025-04-150": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 96,
+   "reason": "Call-A-Head is a portable toilet rental vendor, and all 741 of its prior payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-04-060": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 88,
+   "reason": "Payee's history is dominated by Maintenance Supplies (174 of 190), and this small M&O payment fits that pattern."
+  },
+  "2025-04-136": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 88,
+   "reason": "Payee's history is overwhelmingly Maintenance Supplies (48 of 51), and forestry safety apparel fits that account."
+  },
+  "2025-05-062": {
+   "account": "FUEL OIL",
+   "confidence": 96,
+   "reason": "Sprague is a fuel oil supplier, and all 518 of its earlier payments were booked to FUEL OIL."
+  },
+  "2025-05-003": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has 946 of 950 prior payments booked to general supplies, and this small office-supply purchase fits that pattern."
+  },
+  "2025-04-009": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 50,
+   "reason": "This is a new goods payee supplying materials for a ramp project from the maintenance and operations OTPS budget, which most often books to Maintenance Supplies, though Supplies + Materials - General is also plausible."
+  },
+  "2025-05-171": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 55,
+   "reason": "Sports coating paints and materials bought by Maintenance & Operations are typically maintenance supplies, though a new payee could also be booked to general supplies and materials."
+  },
+  "2025-04-106": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly (~86%) book to Maintenance Supplies, with some spread to general supplies, cleaning supplies and equipment."
+  },
+  "2025-05-025": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 55,
+   "reason": "A debris removal service contract from a new payee is most likely booked to general contractual services, though cleaning services or rentals are plausible alternatives."
+  },
+  "2025-06-187": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has 1136 of 1140 prior payments booked to Supplies + Materials - General, and this small office-supply contract payment fits that pattern."
+  },
+  "2025-06-059": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 820 of this payee's earlier payments were booked to Motor Vehicle Fuel, and this payment fits that pattern."
+  },
+  "2025-04-013": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 86,
+   "reason": "This is a capital contract payment to a construction contractor whose history is mostly IOTB Construction (31 of 36), and the $31K amount looks like a progress payment rather than an interest payment."
+  },
+  "2025-06-017": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Payee's history is dominated by MAINTENANCE SUPPLIES (548 of 662), and a small $82.63 purchase fits supplies rather than equipment."
+  },
+  "2025-04-006": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 90,
+   "reason": "SID Tool Co (MSC Industrial) is a maintenance/industrial supply vendor whose payments went to Maintenance Supplies 124 of 132 times, and this is a small maintenance and operations purchase."
+  },
+  "2025-04-113": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maint & Operations have overwhelmingly (about 86%) been booked to Maintenance Supplies, though the history is mixed enough to leave some doubt."
+  },
+  "2025-05-040": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from maintenance & operations were overwhelmingly booked to Maintenance Supplies (about 85% of 5,500 prior payments), though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-04-020": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 82,
+   "reason": "This is a capital contract payment to a landscaping contractor whose history is mostly IOTB construction, and the amount is too large to be prompt payment interest, which is that payee's only other account."
+  },
+  "2025-06-026": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "S&S Worldwide's 490 prior payments all went to Supplies + Materials - General, and this event-supplies contract fits that account."
+  },
+  "2025-05-047": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Call-A-Head is a portable toilet rental vendor, and all 768 of its earlier payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-04-035": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 50,
+   "reason": "The contract covers mirror replacement service plus supplies, and the payee's history is split evenly between MAINT & REP GENERAL and MAINTENANCE SUPPLIES, so the service component slightly favors repair."
+  },
+  "2025-04-147": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 86,
+   "reason": "Veratics Inc's history is dominated by Maintenance Supplies (174 of 190 payments), and this small maintenance & operations payment fits that pattern."
+  },
+  "2025-05-146": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 85% of 5,500 prior payments), though some went to general supplies or cleaning supplies."
+  },
+  "2025-06-120": {
+   "account": "DESIGN-CONSULTANT-IOTB",
+   "confidence": 75,
+   "reason": "Capital-funded design and construction management services for green infrastructure (non-building site work) by an engineering consultant most likely book to DESIGN-CONSULTANT-IOTB, though this is a new payee with no history to confirm it."
+  },
+  "2025-04-021": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 75,
+   "reason": "This is a capital contract payment to a landscaping contractor whose history is mostly IOTB construction (90 of 121), though about a quarter of its payments went to prompt payment interest, and the irregular amount leaves some chance this is interest."
+  },
+  "2025-05-053": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 58,
+   "reason": "This is a capital construction management contract, and AECOM's history goes mostly to IOTB CONSTRUCTION (37 of 62 payments), though CONSTRUCTION-BUILDINGS and the interest and design accounts also appear."
+  },
+  "2025-05-189": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Call-A-Head is a portable toilet rental vendor, and all 768 of its earlier payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-06-124": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 78,
+   "reason": "Silent disco event hosting is a service contract, and most of this payee's history (66 of 82) went to Contractual Services General, though the tiny $20 amount and the mixed history add some uncertainty."
+  },
+  "2025-04-179": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations have overwhelmingly (~86%) been booked to Maintenance Supplies, and this small contract purchase fits that pattern."
+  },
+  "2025-04-081": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 97,
+   "reason": "The payee's 402 earlier payments all went to Supplies + Materials - General, and arts and craft supplies for recreation fit that account."
+  },
+  "2025-04-042": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly book to Maintenance Supplies (about 86% of 4,821 prior payments), and nothing about this small contract purchase points elsewhere."
+  },
+  "2025-06-138": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 96,
+   "reason": "This is a capital park reconstruction contract, and all 20 of the payee's earlier payments were booked to IOTB CONSTRUCTION."
+  },
+  "2025-06-182": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 50,
+   "reason": "Gemplers supplies horticultural and maintenance goods, but its history is split evenly between MAINTENANCE SUPPLIES and SUPPLIES + MATERIALS - GENERAL, so this pick is close to a coin flip."
+  },
+  "2025-06-096": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 62,
+   "reason": "Grainger payments overwhelmingly book to Maintenance Supplies (~84%), though this tiny payment from the Design & Engineering department may instead be general supplies."
+  },
+  "2025-04-134": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 82,
+   "reason": "A maintenance, operations and programming contract paid from the Maintenance & Operations OTPS budget matches the payee's earlier Contractual Services General bookings, whereas its IOTB Construction payments were capital work."
+  },
+  "2025-06-154": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 96,
+   "reason": "Elevator maintenance and repair contract, and all 75 prior payments to this payee were booked to MAINT & REP GENERAL."
+  },
+  "2025-05-017": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 95,
+   "reason": "All 750 earlier payments to this fuel supplier were booked to Motor Vehicle Fuel, and nothing about this payment suggests a different account."
+  },
+  "2025-06-127": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "About 84% of Grainger's 6,076 prior payments were booked to Maintenance Supplies, and the payment comes from the maintenance and operations department, though the payee's mixed history leaves some chance of another supplies account."
+  },
+  "2025-04-044": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly (~86%) book to Maintenance Supplies, though some go to general supplies, cleaning, or equipment."
+  },
+  "2025-05-054": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 750 prior payments from this oil company were booked to Motor Vehicle Fuel, and this payment fits that pattern."
+  },
+  "2025-05-200": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 70,
+   "reason": "Payee's history is dominated by SUPPLIES + MATERIALS - GENERAL (163 of 216 payments), though meaningful shares went to MAINTENANCE SUPPLIES and other supply accounts."
+  },
+  "2025-06-118": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "The payment is for a copier rental continuation, and this payee's history is almost entirely RENTALS OF MISC.EQUIP (706 of 708 payments)."
+  },
+  "2025-04-024": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 95,
+   "reason": "Konica Minolta copier lease payments have gone to RENTALS OF MISC.EQUIP in all 119 prior cases, and this small contract payment fits that pattern."
+  },
+  "2025-04-007": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 88,
+   "reason": "SID Tool (MSC Industrial) is a maintenance supply vendor whose payments went overwhelmingly (124 of 132) to Maintenance Supplies, with a minority to Supplies + Materials - General."
+  },
+  "2025-04-040": {
+   "account": "FUEL OIL",
+   "confidence": 97,
+   "reason": "Sprague is a fuel oil supplier and all 433 of its prior payments were booked to FUEL OIL."
+  },
+  "2025-05-130": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 62,
+   "reason": "This is a capital contract payment, and the payee's history is mostly Construction-Buildings (16 of 25), with some payments going to other accounts."
+  },
+  "2025-04-095": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "This is a copier rental continuation, and the payee's history goes almost entirely (584 of 586 payments) to RENTALS OF MISC.EQUIP."
+  },
+  "2025-06-083": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 35,
+   "reason": "A small goods purchase from a new payee under a multimedia equipment contract most likely books to general supplies, though equipment general or data processing supplies are plausible alternatives."
+  },
+  "2025-04-181": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 95,
+   "reason": "Canon copier lease payments are almost always booked to rentals of misc. equipment (584 of 586 prior payments), and this small contract payment fits that pattern."
+  },
+  "2025-05-004": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 72,
+   "reason": "Payee's history is dominated by SUPPLIES + MATERIALS - GENERAL (163 of 216), with some MAINTENANCE SUPPLIES, so the general supplies account is most likely."
+  },
+  "2025-05-173": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly go to Maintenance Supplies (about 85% of 5,500 prior payments), though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-04-102": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "Staples has 790 of 794 prior payments booked to Supplies + Materials - General, and this small office-supply purchase carries no purpose suggesting otherwise."
+  },
+  "2025-05-163": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples payments have gone to Supplies + Materials - General 946 of 950 times, and this small office-supply purchase fits that pattern."
+  },
+  "2025-06-033": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 92,
+   "reason": "Xerox payments from this payee were booked to equipment rentals in 62 of 64 prior cases, consistent with copier lease charges."
+  },
+  "2025-05-008": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 96,
+   "reason": "Call-A-Head supplies portable toilet rentals, and all 768 of this payee's earlier payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-04-131": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 90,
+   "reason": "The payee's septic waste removal contract has been booked to MAINT & REP GENERAL in 121 of 127 prior payments."
+  },
+  "2025-05-102": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 70,
+   "reason": "Capital contract for reconstruction of a garage building in Cunningham Park points to building construction rather than IOTB site work, though as a new payee with an electrical-contractor profile there is some chance it is coded to IOTB CONSTRUCTION."
+  },
+  "2025-05-092": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 92,
+   "reason": "SID Tool (MSC Industrial) is a maintenance-supply vendor whose payments went to Maintenance Supplies 177 of 185 times, and this is a small maintenance-department purchase."
+  },
+  "2025-06-066": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 55,
+   "reason": "A new nonprofit park conservancy paid under contracts from the maintenance OTPS budget most likely holds a maintenance/stewardship services agreement, which is booked to contractual services general, though the vague purpose and lack of payee history leave real uncertainty."
+  },
+  "2025-06-016": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 72,
+   "reason": "This is a capital construction management contract, and most of Arcadis's history (158 of 206 payments) went to IOTB CONSTRUCTION, though some went to CONSTRUCTION-BUILDINGS and other accounts."
+  },
+  "2025-04-026": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "About 86% of Grainger's 4,821 prior payments were booked to Maintenance Supplies, and a maintenance and operations purchase fits that account, though some past payments went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-06-176": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "This payee's 82 earlier payments all went to Supplies + Materials - General, and the plant purchase contract fits that account."
+  },
+  "2025-04-037": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 55,
+   "reason": "Roll-off containers for a garage are typically rented equipment, though as a new payee with a goods classification it could be a purchase booked to supplies or equipment."
+  },
+  "2025-05-182": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 96,
+   "reason": "An elevator maintenance and repair contract whose payee has 36 of 36 prior payments booked to MAINT & REP GENERAL."
+  },
+  "2025-06-052": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples payments went to Supplies + Materials - General in 1136 of 1140 prior cases, and this small office-supply purchase fits that pattern."
+  },
+  "2025-06-102": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from maintenance & operations are overwhelmingly (~84%) booked to Maintenance Supplies, though some go to general supplies or cleaning supplies."
+  },
+  "2025-06-032": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maint & Operations overwhelmingly (about 84%) book to Maintenance Supplies, with some spread to general supplies and cleaning supplies."
+  },
+  "2025-04-176": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from maintenance & operations overwhelmingly (about 86%) book to Maintenance Supplies, and this small contract purchase fits that pattern, though some go to general or cleaning supplies."
+  },
+  "2025-04-197": {
+   "account": "PROMPT PAYMENT INTEREST",
+   "confidence": 35,
+   "reason": "Although Arcadis payments for capital construction supervision mostly book to IOTB CONSTRUCTION (134 of 181), this small odd amount ($207.98) looks like a prompt payment interest charge, which this payee has had before, so it is a close call between the two."
+  },
+  "2025-04-014": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 50,
+   "reason": "A capital-contract payment to a new construction contractor with no stated purpose most likely books to IOTB CONSTRUCTION, the largest capital construction account, though CONSTRUCTION-BUILDINGS is a real alternative."
+  },
+  "2025-04-107": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from maintenance & operations were overwhelmingly (about 86%) booked to Maintenance Supplies, though some went to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-05-106": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 62,
+   "reason": "This payee's history is mostly MAINT & REP GENERAL (41 of 63 payments), with a sizable minority in CONTRACTUAL SERVICES GENERAL, so the pick is likely but uncertain."
+  },
+  "2025-05-015": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 55,
+   "reason": "Translation services are contractual services, and this payee's history is split between Contractual Services General (65) and Maint & Rep General (57), with Contractual Services slightly more common."
+  },
+  "2025-04-003": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 55,
+   "reason": "Basketball backboards and accessories bought by Maint & Operations for citywide park upkeep are most likely booked as maintenance supplies, though General Supplies is plausible and this new payee has no history."
+  },
+  "2025-04-061": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations have overwhelmingly (about 86%) been booked to Maintenance Supplies, and a small $47 purchase fits that pattern."
+  },
+  "2025-05-055": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 750 of this payee's earlier payments were booked to Motor Vehicle Fuel, and this routine fuel contract payment fits that same pattern."
+  },
+  "2025-04-141": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 90,
+   "reason": "SID Tool (MSC Industrial) payments from Maint & Operations were booked to Maintenance Supplies 124 of 132 times, with the rest going to Supplies + Materials - General."
+  },
+  "2025-04-118": {
+   "account": "FUEL OIL",
+   "confidence": 96,
+   "reason": "Sprague is a fuel oil supplier and all 433 prior payments from this payee were booked to FUEL OIL."
+  },
+  "2025-04-015": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 55,
+   "reason": "A new construction contractor paid under Capital Contracts most likely books to IOTB CONSTRUCTION, the largest capital construction account, though CONSTRUCTION-BUILDINGS is also plausible."
+  },
+  "2025-06-082": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 75,
+   "reason": "The contract purpose is explicitly maintenance supplies for Van Cortlandt Park, and most of this horticultural tool vendor's history went to Maintenance Supplies, though a sizable share went to General Supplies."
+  },
+  "2025-04-199": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "Global Montello is a fuel supplier, and all 206 of this payee's prior payments were booked to Motor Vehicle Fuel."
+  },
+  "2025-06-183": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 50,
+   "reason": "Gemplers supplies for the Greenbelt Native Plant Center are split evenly in the payee's history between maintenance supplies and general supplies, so this is close to a coin flip, with a slight lean toward maintenance supplies as the larger account for horticultural goods."
+  },
+  "2025-04-168": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 90,
+   "reason": "SID Tool Co (MSC Industrial) is a maintenance supplies vendor, and 124 of its 132 prior payments were booked to Maintenance Supplies."
+  },
+  "2025-04-180": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations have overwhelmingly been booked to Maintenance Supplies (about 86% of 4,821 prior payments), though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-06-170": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "Grainger payments from maintenance & operations overwhelmingly (about 84%) go to Maintenance Supplies, though the history is mixed with general supplies and cleaning supplies."
+  },
+  "2025-04-062": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from maintenance & operations are overwhelmingly booked to Maintenance Supplies (about 86% of 4,821 prior payments), though some mixed history remains."
+  },
+  "2025-06-167": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 93,
+   "reason": "All 57 prior payments from this uniform vendor under the same contract went to SUPPLIES + MATERIALS - GENERAL, and uniforms fit that account."
+  },
+  "2025-04-169": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "Staples payments have gone almost exclusively (790 of 794) to general supplies and materials, and this small office-supply purchase fits that pattern."
+  },
+  "2025-05-199": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has 946 of 950 prior payments booked to SUPPLIES + MATERIALS - GENERAL, and nothing about this small payment points to another account."
+  },
+  "2025-04-173": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 72,
+   "reason": "The payment comes from the expense (OTPS) department for work plan development services, and most of this payee's earlier payments (29 of 42) were booked to Contractual Services General."
+  },
+  "2025-06-035": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 88,
+   "reason": "The payee's 12 prior payments all went to Contractual Services General, and this recycling service contract fits that account, though the small amount could be interest or a reclass."
+  },
+  "2025-05-168": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 96,
+   "reason": "A capital park reconstruction contract with a payee whose 17 prior payments all went to IOTB CONSTRUCTION."
+  },
+  "2025-05-119": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from the maintenance and operations department have overwhelmingly been booked to Maintenance Supplies (about 85% of 5,500 earlier payments), though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-04-084": {
+   "account": "FUEL OIL",
+   "confidence": 97,
+   "reason": "Sprague is a fuel supplier whose 433 prior payments were all booked to FUEL OIL, and nothing about this payment suggests a different account."
+  },
+  "2025-05-154": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 82,
+   "reason": "This is a capital contract payment to a paving and landscaping contractor whose history is mostly IOTB Construction (11 of 14 payments), and the round-ish amount reads as a progress payment rather than prompt payment interest."
+  },
+  "2025-06-107": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples went to Supplies + Materials - General in 1136 of 1140 prior payments, and this small office-supply contract payment fits that pattern."
+  },
+  "2025-06-132": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 78,
+   "reason": "Most of this payee's prior payments (16 of 19) went to general supplies and materials, and this small purchase with no stated purpose fits that pattern."
+  },
+  "2025-04-115": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 90,
+   "reason": "The payee's history is about 92% Maintenance Supplies, and this small storehouse and greenhouse supply purchase fits that account."
+  },
+  "2025-05-063": {
+   "account": "FUEL OIL",
+   "confidence": 97,
+   "reason": "Sprague is a fuel oil supplier, and all 518 of its prior payments were booked to FUEL OIL."
+  },
+  "2025-05-175": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations have overwhelmingly been booked to Maintenance Supplies (about 85% of 5,500 prior payments), though the history also includes general supplies, cleaning supplies and equipment."
+  },
+  "2025-04-058": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "All 116 prior payments from this payee went to Supplies + Materials - General, and the T-shirt purchase for campers and staff fits that account."
+  },
+  "2025-04-002": {
+   "account": "FUEL OIL",
+   "confidence": 96,
+   "reason": "Sprague is a fuel oil supplier and every one of its 433 prior payments was booked to FUEL OIL."
+  },
+  "2025-05-073": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has 946 of 950 prior payments booked to Supplies + Materials - General, and this small office-supply purchase fits that pattern."
+  },
+  "2025-04-122": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 85,
+   "reason": "The payee's 21 prior payments all went to IOTB CONSTRUCTION under this capital construction contract, though a comfort station reconstruction could arguably be booked to CONSTRUCTION-BUILDINGS."
+  },
+  "2025-06-019": {
+   "account": "DESIGN-CONSULTANT-IOTB",
+   "confidence": 94,
+   "reason": "Landscape architecture design capital contract with payee history overwhelmingly booked to DESIGN-CONSULTANT-IOTB (29 of 31), and the amount is not consistent with an interest payment."
+  },
+  "2025-05-177": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly go to Maintenance Supplies (about 85% of 5500 prior payments), though some went to general supplies or cleaning supplies."
+  },
+  "2025-05-123": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 88,
+   "reason": "This is a capital construction contract for reconstruction of the NYS Pavilion observation towers, and all 9 of the payee's earlier payments were booked to IOTB CONSTRUCTION, though a building-related project could plausibly go to CONSTRUCTION-BUILDINGS."
+  },
+  "2025-06-014": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maint & Operations overwhelmingly (~84%) book to Maintenance Supplies, though some go to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-06-079": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations were overwhelmingly booked to Maintenance Supplies (about 84% of 6,076 prior payments), though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-04-086": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 60,
+   "reason": "Electrical supplies purchased by Maint & Operations for a park facility are typically booked to Maintenance Supplies, though a new payee leaves some chance of Supplies + Materials - General."
+  },
+  "2025-06-091": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 35,
+   "reason": "The payee is redacted and has mixed history, and its IOTB construction payments typically come from capital budgets, so a Maint & Operations OTPS payment with no contract most likely goes to contractual services general, though supplies is also plausible."
+  },
+  "2025-05-042": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "Grainger payments overwhelmingly (~85%) book to Maintenance Supplies, and this small contract purchase has no purpose details pointing elsewhere."
+  },
+  "2025-06-044": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations have overwhelmingly (about 84%) been booked to Maintenance Supplies, though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-04-054": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Every one of this payee's 67 earlier payments went to Supplies + Materials - General, and arts and crafts supplies for rec events fit that account."
+  },
+  "2025-04-036": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 649 earlier payments from this payee went to Motor Vehicle Fuel, and this contract payment from Maintenance & Operations fits the same pattern."
+  },
+  "2025-06-097": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 72,
+   "reason": "Grainger payments are booked overwhelmingly (about 84%) to Maintenance Supplies, though the Design & Engineering department and the small amount leave some chance of General Supplies."
+  },
+  "2025-05-176": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "About 85% of Grainger's 5,500 prior payments were booked to Maintenance Supplies, and a Maint & Operations OTPS contract payment fits that pattern, though its mixed history leaves some chance of another supplies account."
+  },
+  "2025-06-067": {
+   "account": "EQUIPMENT GENERAL",
+   "confidence": 62,
+   "reason": "Both earlier payments from this shipping-container vendor were booked to EQUIPMENT GENERAL, though the small $840 amount could also point to a container rental."
+  },
+  "2025-06-057": {
+   "account": "CLEANING SERVICES",
+   "confidence": 93,
+   "reason": "The pest management contract matches the payee's consistent history, with all 21 prior payments booked to Cleaning Services."
+  },
+  "2025-04-033": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from the Maintenance & Operations department have mostly been booked to Maintenance Supplies (about 86% of 4,821 prior payments), and nothing about this small $80.55 purchase points elsewhere."
+  },
+  "2025-04-091": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 83,
+   "reason": "Grainger's payments have overwhelmingly (about 86%) been booked to Maintenance Supplies, and a small purchase from the M&O department fits that pattern, though some go to general supplies or cleaning supplies."
+  },
+  "2025-04-200": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 93,
+   "reason": "All 31 prior payments from this payee for auto waste disposal services went to MAINT & REP GENERAL, and this payment matches that same contract purpose."
+  },
+  "2025-05-101": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 93,
+   "reason": "All 49 prior payments to this greenhouse supplier went to Supplies + Materials - General, and soil/potting supplies fit that account."
+  },
+  "2025-05-094": {
+   "account": "CLEANING SERVICES",
+   "confidence": 88,
+   "reason": "Pest control contractor with 227 of 246 prior payments booked to Cleaning Services, and this is a contract payment consistent with that service pattern."
+  },
+  "2025-05-012": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 78,
+   "reason": "Grainger payments overwhelmingly (~85%) go to Maintenance Supplies, though the recreation department and small amount leave some chance of general or cleaning supplies."
+  },
+  "2025-05-114": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 68,
+   "reason": "Pool chemicals under a supply contract, and this payee's history is mostly booked to Supplies + Materials - General (20 of 29), with some payments going to Equipment General and Maintenance Supplies."
+  },
+  "2025-04-127": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 96,
+   "reason": "Call-A-Head is a portable toilet rental vendor and all 741 prior payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-04-121": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations were overwhelmingly booked to Maintenance Supplies (about 86% of 4,821 earlier payments), though some went to general supplies, cleaning supplies or equipment."
+  },
+  "2025-06-110": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "Grainger payments from Maintenance & Operations have overwhelmingly (about 84%) been booked to Maintenance Supplies, though some went to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-05-035": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 60,
+   "reason": "The contract purpose is buying materials to repair lifeguard towers, which points to maintenance supplies, but the payee's history is split evenly with contractual services."
+  },
+  "2025-05-079": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 86,
+   "reason": "JP Morgan Chase payments (P-card settlements) have been booked to Supplies + Materials - General in 248 of 272 cases, and this small M&O OTPS charge fits that pattern."
+  },
+  "2025-05-020": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 68,
+   "reason": "Herc Rentals is an equipment rental company whose payments mostly went to Rentals of Misc. Equip (61 of 86), though a meaningful share went to Contractual Services General."
+  },
+  "2025-04-053": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "All 67 prior payments to this party-supply vendor were booked to Supplies + Materials - General, and the arts and crafts purpose fits that account."
+  },
+  "2025-06-030": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 84% of 6,076 prior payments), though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-06-061": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 72,
+   "reason": "This is a capital contract to a landscaping contractor whose history is mostly IOTB CONSTRUCTION, though the small amount raises some chance it is a prompt payment interest payment like the 31 earlier ones."
+  },
+  "2025-04-098": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "This is a copier rental continuation, and all 119 of this payee's earlier payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-06-037": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 96,
+   "reason": "This is a paint purchase for maintenance operations, and all 118 of this payee's earlier payments were booked to Maintenance Supplies."
+  },
+  "2025-04-019": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 649 prior payments from this fuel vendor were booked to Motor Vehicle Fuel, and this contract payment fits that pattern."
+  },
+  "2025-04-128": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "All 67 prior payments from this payee were booked to Supplies + Materials - General, and this payment is for programming supplies for events in Queens, which fits that account."
+  },
+  "2025-04-071": {
+   "account": "MAINT & REP MOTOR VEH EQUIP",
+   "confidence": 72,
+   "reason": "Payee is a fleet vehicle services vendor whose history is mostly (31 of 41) booked to motor vehicle maintenance and repair, with the remainder to contractual services general."
+  },
+  "2025-06-177": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 97,
+   "reason": "All 749 of this payee's earlier payments, which are likely chemical supplies such as pool chlorine, were booked to SUPPLIES + MATERIALS - GENERAL."
+  },
+  "2025-06-134": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 93,
+   "reason": "This is a capital construction contract for pedestrian bridge reconstruction (infrastructure, not buildings), and the payee's history is overwhelmingly IOTB CONSTRUCTION (20 of 22 payments)."
+  },
+  "2025-04-085": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 72,
+   "reason": "This is a capital construction contract for a playground reconstruction, which falls under IOTB (improvements other than buildings) construction rather than building construction, though the payee is new and the small amount could also be prompt payment interest."
+  },
+  "2025-04-066": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 86% of 4,821 prior payments), with some spread to general and cleaning supplies."
+  },
+  "2025-06-020": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 92,
+   "reason": "DJ services for an event are a contracted service, and both of this payee's earlier payments were booked to Contractual Services General."
+  },
+  "2025-05-075": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples payments have gone almost entirely (946 of 950) to Supplies + Materials - General, and this small office-supply purchase fits that pattern."
+  },
+  "2025-05-107": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 93,
+   "reason": "SID Tool Co (MSC Industrial) is a maintenance supplies vendor, and 177 of its 185 prior payments were booked to Maintenance Supplies."
+  },
+  "2025-06-090": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "All 53 prior payments from this greenhouse supplies vendor were booked to Supplies + Materials - General, and this contract purpose is consistent with that."
+  },
+  "2025-06-056": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 68,
+   "reason": "This payee's construction management capital contract payments went mostly to CONSTRUCTION-BUILDINGS (27 of 36), with some to IOTB CONSTRUCTION and a few small amounts to prompt payment interest, so the account is likely but not certain."
+  },
+  "2025-04-164": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations have overwhelmingly (~86%) been booked to Maintenance Supplies, though some go to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-04-186": {
+   "account": "DESIGN-CONSULTANT-IOTB",
+   "confidence": 92,
+   "reason": "Landscape architecture design services under a capital contract for a parkway project, and the payee's history is predominantly DESIGN-CONSULTANT-IOTB, with only a few prompt-payment interest items."
+  },
+  "2025-05-156": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 60,
+   "reason": "The contract covers various supplies for Urban Park Service beach season, and this payee's history is split mostly between general supplies (102) and maintenance supplies (81), so general supplies is the more likely account."
+  },
+  "2025-06-172": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "Every one of the payee's 217 earlier payments was booked to Supplies + Materials - General, and summer camp staff uniforms are general supplies."
+  },
+  "2025-06-006": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has 1136 of 1140 prior payments booked to Supplies + Materials - General, and this small office-supply purchase fits that pattern."
+  },
+  "2025-06-193": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 93,
+   "reason": "The contract is for preventative maintenance and repair of kitchen and laundry equipment, and all 8 of this payee's earlier payments were booked to MAINT & REP GENERAL."
+  },
+  "2025-05-026": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Call-A-Head is a portable toilet rental vendor, and all 768 of its prior payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-05-071": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 95,
+   "reason": "All 100 earlier payments from this payee were booked to Maintenance Supplies, and light bulbs for recreation centers are typical maintenance supplies."
+  },
+  "2025-04-159": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "All 402 prior payments from this recreation supplies vendor went to SUPPLIES + MATERIALS - GENERAL, and this purchase of supplies for outdoor event games fits that account."
+  },
+  "2025-06-023": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "All 490 prior payments to this payee, a recreation and event supplies vendor, were booked to Supplies + Materials - General, and this purchase of spring event supplies fits that account."
+  },
+  "2025-05-191": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 90,
+   "reason": "The contract purpose is maintenance supplies, and 29 of this payee's 31 prior payments were booked to MAINTENANCE SUPPLIES."
+  },
+  "2025-04-039": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 60,
+   "reason": "Roll-off container service for a garage is typically booked as equipment rental, though it could also be coded as contractual services, and this is a new payee with no history."
+  },
+  "2025-05-122": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 95,
+   "reason": "All 750 prior payments to this payee were booked to Motor Vehicle Fuel, and this small contract payment fits that pattern."
+  },
+  "2025-05-077": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 85% of 5,500 prior payments), with some spread to general supplies, cleaning supplies and equipment."
+  },
+  "2025-04-175": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 83,
+   "reason": "Grainger payments from Maintenance & Operations were overwhelmingly booked to Maintenance Supplies (about 86% of 4,821), though the mixed history keeps some uncertainty."
+  },
+  "2025-04-074": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 95,
+   "reason": "This is a capital construction contract to reconstruct a building (Lost Battalion Hall), and 70 of the payee's 71 prior payments were booked to CONSTRUCTION-BUILDINGS."
+  },
+  "2025-05-129": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 93,
+   "reason": "This is a capital park construction contract payment from a payee whose history is mostly IOTB Construction, and the round $70,000 amount points to a progress payment rather than prompt payment interest."
+  },
+  "2025-06-136": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 96,
+   "reason": "All 77 prior payments to this film-licensing payee went to RENTALS OF MISC.EQUIP, and this payment has the same contract purpose."
+  },
+  "2025-04-011": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 55,
+   "reason": "This is a capital construction contract for the pool filtration system reconstruction, and the payee's history splits mostly between Construction-Buildings and IOTB Construction, so I lean to buildings because pool filtration is building-type work, though IOTB is quite possible."
+  },
+  "2025-05-084": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "The payee has a consistent history of 204 payments all booked to Supplies + Materials - General, and summer camp uniforms fit that account."
+  },
+  "2025-05-186": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "This payee's history is dominated by MAINTENANCE SUPPLIES (497 of 592 payments), and a small $96 electric-motor purchase fits maintenance supplies rather than equipment."
+  },
+  "2025-05-148": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly (about 85%) go to Maintenance Supplies, and a small $88.50 purchase fits that pattern, though some go to general or cleaning supplies."
+  },
+  "2025-04-191": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 93,
+   "reason": "The payment is for an elevator maintenance and repair contract, and all 8 of this payee's earlier payments were booked to MAINT & REP GENERAL."
+  },
+  "2025-05-197": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples payments were booked to Supplies + Materials - General 946 of 950 times, and this small $3.88 office-supply charge fits that pattern."
+  },
+  "2025-04-161": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from maintenance & operations overwhelmingly (~86%) book to Maintenance Supplies, though some go to general supplies or cleaning supplies."
+  },
+  "2025-05-006": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 92,
+   "reason": "The payee's 32 earlier payments were all booked to Supplies + Materials - General, and this purchase of work gloves and safety items fits that account."
+  },
+  "2025-04-097": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 90,
+   "reason": "The payee booked 95 of its 103 earlier payments to Maintenance Supplies, and this small storehouse and greenhouse supply purchase fits that account."
+  },
+  "2025-06-115": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 820 prior payments from this fuel vendor were booked to Motor Vehicle Fuel, and this contract payment from Maintenance & Operations fits the same pattern."
+  },
+  "2025-05-188": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Call-A-Head is a portable toilet rental vendor, and all 768 of its prior payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-06-087": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 93,
+   "reason": "The payee has a consistent history of 53 payments all booked to Supplies + Materials - General, and this seed and plant purchase fits that pattern."
+  },
+  "2025-06-100": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 95,
+   "reason": "This is a capital playground reconstruction contract, and the payee's history goes overwhelmingly to IOTB CONSTRUCTION (37 of 39 payments)."
+  },
+  "2025-06-005": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 60,
+   "reason": "The payee's history is mixed but leans toward MAINT & REP GENERAL (41 of 65 payments), with CONTRACTUAL SERVICES GENERAL a substantial alternative (23 of 65)."
+  },
+  "2025-04-155": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "All 402 prior S&S Worldwide payments went to Supplies + Materials - General, and this purchase of recreation event game supplies fits that account."
+  },
+  "2025-06-148": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 95,
+   "reason": "All 118 of the payee's prior payments were booked to Maintenance Supplies, and spray painting supplies for M&O fit that account."
+  },
+  "2025-06-158": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 72,
+   "reason": "Arcadis capital construction management payments were mostly booked to IOTB CONSTRUCTION (158 of 206), with some going to CONSTRUCTION-BUILDINGS and other accounts."
+  },
+  "2025-04-076": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 97,
+   "reason": "Global Montello is a fuel supplier, and all 206 of its prior payments were booked to Motor Vehicle Fuel."
+  },
+  "2025-05-076": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 80,
+   "reason": "The contract is for sports supplies for a rec center, and this payee was booked mostly to Supplies + Materials - General (49 of 63 earlier payments), with some going to Equipment General."
+  },
+  "2025-05-100": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 88,
+   "reason": "Fencing materials for Brooklyn operations from a goods vendor whose history is overwhelmingly booked to Maintenance Supplies (122 of 134)."
+  },
+  "2025-04-099": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 92,
+   "reason": "All 34 of this payee's earlier payments, for industrial gas and equipment, were booked to Supplies + Materials - General, so this small contract payment most likely goes there too."
+  },
+  "2025-05-050": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Call-A-Head is a portable toilet rental vendor, and all 768 of its prior payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-05-029": {
+   "account": "FUEL OIL",
+   "confidence": 97,
+   "reason": "Sprague is a fuel supplier whose 518 prior payments all went to FUEL OIL, and this maintenance-and-operations contract payment fits that pattern."
+  },
+  "2025-05-137": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Call-A-Head is a portable toilet rental vendor, and all 768 of its prior payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-04-049": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "All 67 prior Fun Express payments went to Supplies + Materials - General, and arts and crafts supplies for rec events fit that account."
+  },
+  "2025-05-131": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from the maintenance and operations department are overwhelmingly booked to Maintenance Supplies (about 85% of 5,500), though some went to general supplies or cleaning supplies."
+  },
+  "2025-06-063": {
+   "account": "DESIGN-CONSULTANT-IOTB",
+   "confidence": 72,
+   "reason": "Landscape architectural design on a capital contract fits IOTB design consulting, which took most of this payee's prior payments, though some went to buildings design."
+  },
+  "2025-05-093": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Most of this payee's history (497 of 592 payments) went to Maintenance Supplies, and a small $74.76 payment fits supplies better than equipment."
+  },
+  "2025-06-093": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly book to Maintenance Supplies (about 84% of 6,076 prior payments), though some go to general supplies or cleaning supplies."
+  },
+  "2025-06-069": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 72,
+   "reason": "The payment comes from the expense (OTPS) department under an environmental engineering services contract, and half of this payee's history went to Contractual Services General, while the capital design accounts usually appear for capital-funded work."
+  },
+  "2025-04-012": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 80,
+   "reason": "Capital contract payment to a mechanical contractor whose history is mostly CONSTRUCTION-BUILDINGS (13 of 15), though the small odd amount leaves some chance it is prompt payment interest."
+  },
+  "2025-05-087": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 93,
+   "reason": "Capital contract payment to a landscape contractor whose 11 prior payments all went to IOTB CONSTRUCTION."
+  },
+  "2025-05-126": {
+   "account": "DESIGN-CONSULTANT-IOTB",
+   "confidence": 95,
+   "reason": "This is a capital professional-services REI contract for a bridge/infrastructure rehab, and all 11 prior payments from this payee went to DESIGN-CONSULTANT-IOTB."
+  },
+  "2025-05-064": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 55,
+   "reason": "Quarry stones for field upkeep bought by Maintenance & Operations are typical maintenance supplies, though this new payee could also be booked to general supplies."
+  },
+  "2025-05-058": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 80,
+   "reason": "This payee's history is mostly MAINT & REP GENERAL (6 of 7 payments) for the recurring farrier service contract, with one payment booked to CONTRACTUAL SERVICES GENERAL."
+  },
+  "2025-05-124": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 88,
+   "reason": "BlueTriton (water cooler/bottled water vendor) payments were almost always booked to RENTALS OF MISC.EQUIP (93 of 95), consistent with water cooler rental charges, though a small $5 charge could occasionally be a supply item."
+  },
+  "2025-05-067": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 85,
+   "reason": "Capital contract payee whose history is overwhelmingly IOTB Construction (149 of 163), though a small odd amount could be prompt payment interest."
+  },
+  "2025-06-058": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "About 84% of Grainger's 6,076 prior payments, mostly from maintenance and operations, were booked to Maintenance Supplies, though its history is mixed."
+  },
+  "2025-06-119": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 96,
+   "reason": "Canon Solutions copier lease payments have gone almost exclusively (706 of 708) to Rentals of Misc. Equipment, and this small contract payment fits that pattern."
+  },
+  "2025-05-095": {
+   "account": "CLEANING SERVICES",
+   "confidence": 88,
+   "reason": "Pest control contractor whose payments went overwhelmingly to CLEANING SERVICES (227 of 246), and a small contract payment fits that service pattern."
+  },
+  "2025-05-060": {
+   "account": "DESIGN-CONSULTANT-IOTB",
+   "confidence": 62,
+   "reason": "This is a capital engineering design services payment, and LIRO's most frequent prior account is DESIGN-CONSULTANT-IOTB, but the payee's history is mixed (including DEMOLITION and CONTRACTUAL SERVICES GENERAL), so confidence is moderate."
+  },
+  "2025-05-183": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 88,
+   "reason": "A skate event at recreation centers is a contracted service, and both of this payee's earlier payments were booked to Contractual Services General."
+  },
+  "2025-04-109": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "About 86% of Grainger's 4,821 prior payments were booked to Maintenance Supplies, and a modest Maint & Operations purchase fits that pattern, though some go to general supplies, cleaning supplies or equipment."
+  },
+  "2025-06-049": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples payments were booked to Supplies + Materials - General in 1136 of 1140 prior cases, and this small office-supply purchase fits that pattern."
+  },
+  "2025-05-081": {
+   "account": "FUEL OIL",
+   "confidence": 96,
+   "reason": "Sprague is a fuel oil supplier, and all 518 of its earlier payments were booked to FUEL OIL."
+  },
+  "2025-05-051": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from the maintenance and operations department go overwhelmingly (about 85%) to Maintenance Supplies, and this small amount fits a typical supply order."
+  },
+  "2025-04-151": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 40,
+   "reason": "NYCEDC capital payments for park projects like Box Street/Newtown Barge Parks have been booked mostly to CONSTRUCTION-BUILDINGS, though the payee's history is split with design and IOTB accounts, so confidence is moderate."
+  },
+  "2025-06-089": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 93,
+   "reason": "The payee's 53 earlier payments all went to Supplies + Materials - General, and a seed and plant purchase fits that account."
+  },
+  "2025-05-044": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Call-A-Head is a portable toilet rental vendor, and all 768 of its prior payments were booked to Rentals of Misc. Equip."
+  },
+  "2025-06-098": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 72,
+   "reason": "Grainger payments overwhelmingly book to Maintenance Supplies (~84%), though the Design & Engineering department and small amount leave some chance of General Supplies."
+  },
+  "2025-06-010": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "Grainger payments from Maintenance & Operations have mostly been booked to Maintenance Supplies (about 84% of 6,076), though the mixed history across several supply accounts leaves real uncertainty."
+  },
+  "2025-05-193": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 60,
+   "reason": "T-shirts for staff from a new goods vendor are most typically booked to general supplies and materials, though maintenance supplies is possible."
+  },
+  "2025-05-174": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from maintenance & operations are overwhelmingly booked to Maintenance Supplies (~85% of 5500 prior payments), with some spread to general supplies and cleaning supplies."
+  },
+  "2025-05-078": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations have overwhelmingly (about 85%) been booked to Maintenance Supplies, though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-05-065": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 93,
+   "reason": "The payee's 19 earlier payments were all booked to Supplies + Materials - General, and this payment is under the same blanket order for veterinary and horse health supplies."
+  },
+  "2025-05-136": {
+   "account": "EQUIPMENT GENERAL",
+   "confidence": 92,
+   "reason": "All 15 earlier payments from this payee went to Equipment General, and this payment is for exercise equipment for recreation centers, which fits that account."
+  },
+  "2025-05-096": {
+   "account": "CLEANING SERVICES",
+   "confidence": 88,
+   "reason": "Pest control contractor whose payments went overwhelmingly to Cleaning Services (227 of 246), with a contract payment fitting a service charge."
+  },
+  "2025-04-034": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "About 86% of Grainger's 4,821 prior payments were booked to Maintenance Supplies, and this small Maint & Operations purchase fits that pattern, though some of its payments went to general supplies or cleaning supplies."
+  },
+  "2025-05-083": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "All 204 prior payments to this uniform supplier were booked to Supplies + Materials - General, and summer camp uniforms fit that account."
+  },
+  "2025-05-159": {
+   "account": "MAINT & REP MOTOR VEH EQUIP",
+   "confidence": 95,
+   "reason": "All 128 of this auto glass vendor's earlier payments were booked to MAINT & REP MOTOR VEH EQUIP, and this small maintenance and operations contract payment fits that pattern."
+  },
+  "2025-05-045": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Call-A-Head is a portable toilet rental vendor whose 768 prior payments all went to RENTALS OF MISC.EQUIP."
+  },
+  "2025-05-155": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 68,
+   "reason": "This is a capital REI services contract for a bridge reconstruction, which is infrastructure and fits IOTB, and IOTB CONSTRUCTION is the payee's most common account, though its frequent CONSTRUCTION-BUILDINGS bookings leave real uncertainty."
+  },
+  "2025-04-101": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has 790 of 794 prior payments booked to Supplies + Materials - General, and this small office-supply payment fits that pattern."
+  },
+  "2025-04-004": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 90,
+   "reason": "SID Tool (MSC Industrial) payments went overwhelmingly to Maintenance Supplies (124 of 132), and this small M&O purchase fits that pattern."
+  },
+  "2025-06-125": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 92,
+   "reason": "This is a capital construction contract payment for playground reconstruction, and the payee's history is dominated by IOTB CONSTRUCTION (175 of 190); the amount does not look like a small interest payment."
+  },
+  "2025-04-174": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations have overwhelmingly been booked to Maintenance Supplies (about 86% of 4,821 prior payments), and nothing in this small $20 contract payment points elsewhere."
+  },
+  "2025-06-111": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maint & Operations overwhelmingly (~84%) book to Maintenance Supplies, though some go to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-06-166": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 88,
+   "reason": "Topsoil is a general landscaping material, and SiteOne's history is overwhelmingly booked to Supplies + Materials - General (95 of 102), with only a few payments going to Maintenance Supplies."
+  },
+  "2025-04-149": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from maintenance & operations overwhelmingly (about 86%) book to Maintenance Supplies, though some go to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-05-117": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "About 85% of Grainger's 5,500 prior payments were booked to Maintenance Supplies, and this Maint & Operations contract purchase fits that pattern, though some go to general supplies or cleaning supplies."
+  },
+  "2025-04-041": {
+   "account": "FUEL OIL",
+   "confidence": 96,
+   "reason": "Sprague is a fuel oil supplier and all 433 of its earlier payments were booked to FUEL OIL."
+  },
+  "2025-04-140": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 90,
+   "reason": "RBI Corporation's forestry equipment and supplies contract payments were booked to Maintenance Supplies in 113 of 119 prior cases, with the rest going to Supplies + Materials - General."
+  },
+  "2025-06-004": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 62,
+   "reason": "KS Engineers construction management payments on capital contracts were mostly booked to IOTB CONSTRUCTION (46 of 67), though a meaningful share went to DESIGN-CONSULTANT-IOTB, so this is not certain."
+  },
+  "2025-06-143": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 55,
+   "reason": "Translation services are a contractual service, and this payee's history is split almost evenly between CONTRACTUAL SERVICES GENERAL (65) and MAINT & REP GENERAL (62), so the pick is only slightly favored."
+  },
+  "2025-04-116": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 88,
+   "reason": "The payee's history is overwhelmingly MAINTENANCE SUPPLIES (95 of 103 payments), and this contract is for storehouse and greenhouse supplies, which fits that account."
+  },
+  "2025-05-143": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 92,
+   "reason": "SID Tool Co (MSC Industrial) payments from Maintenance & Operations went overwhelmingly to Maintenance Supplies (177 of 185), and this small purchase fits that pattern."
+  },
+  "2025-04-105": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 55,
+   "reason": "A construction corporation paid under Capital Contracts most likely books to IOTB CONSTRUCTION, the larger capital construction account, though CONSTRUCTION-BUILDINGS remains plausible given the new payee and lack of a contract purpose."
+  },
+  "2025-05-142": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 95,
+   "reason": "All 36 prior payments from this elevator maintenance contractor went to MAINT & REP GENERAL, which matches the contract purpose."
+  },
+  "2025-05-088": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "This payee's history is dominated by MAINTENANCE SUPPLIES (497 of 592 payments), and nothing about this modest contract payment points to EQUIPMENT GENERAL, the main alternative."
+  },
+  "2025-05-109": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "Grainger payments are overwhelmingly (about 85%) booked to Maintenance Supplies, though the payee has some mixed history across general supplies, cleaning, and equipment."
+  },
+  "2025-05-024": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 78,
+   "reason": "Waste removal contract for this payee was booked to MAINT & REP GENERAL in 6 of 7 prior payments, with one going to CONTRACTUAL SERVICES GENERAL."
+  },
+  "2025-04-010": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 88,
+   "reason": "Veratics has 174 of 190 prior payments booked to Maintenance Supplies, and this small maintenance-department purchase fits that pattern."
+  },
+  "2025-06-022": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 97,
+   "reason": "All 490 prior payments to S&S Worldwide, an event and craft supplies vendor, were booked to Supplies + Materials - General, and this event-supplies purchase fits that pattern."
+  },
+  "2025-05-196": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "Staples has 946 of 950 prior payments booked to Supplies + Materials - General, and this small office-supply purchase fits that pattern."
+  },
+  "2025-06-175": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 96,
+   "reason": "All 118 prior payments from this payee went to Maintenance Supplies, and the paint supplies purpose fits that account."
+  },
+  "2025-05-153": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Copier rental contract and the payee's history is almost entirely (639 of 641) booked to Rentals of Misc. Equipment."
+  },
+  "2025-06-150": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 95,
+   "reason": "The payee's 118 prior payments all went to Maintenance Supplies, and the spray painting supplies purchase fits that account."
+  },
+  "2025-05-179": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 83,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly (~85%) book to Maintenance Supplies, and a small $27 purchase fits that pattern, though some history goes to general supplies or cleaning supplies."
+  },
+  "2025-05-149": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from the Maintenance & Operations department have overwhelmingly been booked to Maintenance Supplies (about 85% of 5,500 prior payments), though its history is mixed with general supplies and cleaning supplies."
+  },
+  "2025-04-029": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "This is a copier rental continuation, and the payee's history is almost entirely RENTALS OF MISC.EQUIP (584 of 586 payments)."
+  },
+  "2025-06-105": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "This payee's history is dominated by MAINTENANCE SUPPLIES (548 of 662 payments), and a small $399 electric motor supplier payment fits that pattern, though EQUIPMENT GENERAL is a notable alternative."
+  },
+  "2025-06-171": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 72,
+   "reason": "All 53 prior payments to this greenhouse supplier were booked to Supplies + Materials - General, though the germination chamber purpose leaves some chance it goes to Equipment General."
+  },
+  "2025-05-113": {
+   "account": "CLEANING SERVICES",
+   "confidence": 88,
+   "reason": "This pest control payee has booked about 92% of its 246 prior payments to Cleaning Services, and a small contract payment for its service fits that pattern."
+  },
+  "2025-04-017": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 95,
+   "reason": "The payee's 28 earlier payments all went to Contractual Services General, and this tree pest and soil management service contract fits that account."
+  },
+  "2025-04-050": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "All 67 prior payments to Fun Express were booked to Supplies + Materials - General, and this arts-and-crafts supplies purchase for rec events fits that account."
+  },
+  "2025-04-160": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "All 402 prior payments from this payee, a recreation supply vendor whose contract covers event game supplies, went to Supplies + Materials - General."
+  },
+  "2025-05-121": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 88,
+   "reason": "The payee's history is dominated by MAINT & REP GENERAL (17 of 18 payments), and a small contract payment from the maintenance and operations OTPS department fits routine repair work."
+  },
+  "2025-06-046": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "About 84% of Grainger's 6,076 prior payments were booked to Maintenance Supplies, and a small M&O purchase fits that pattern, though some went to general supplies or cleaning supplies."
+  },
+  "2025-04-051": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "All 67 prior payments to this payee went to Supplies + Materials - General, and arts-and-crafts supplies for rec events fit that account."
+  },
+  "2025-04-189": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly (~86%) book to Maintenance Supplies, with some spread to general supplies, cleaning supplies, and equipment."
+  },
+  "2025-06-188": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has booked 1136 of its 1140 prior payments to Supplies + Materials - General, and this small office-supply purchase fits that pattern."
+  },
+  "2025-06-114": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 820 prior payments to this payee were booked to Motor Vehicle Fuel, and this contract payment from Maintenance & Operations fits that pattern."
+  },
+  "2025-04-048": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 95,
+   "reason": "This is a capital construction contract for pathway reconstruction, and all 7 of the payee's prior payments were booked to IOTB CONSTRUCTION."
+  },
+  "2025-06-031": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "About 84% of this payee's 6,076 prior payments (Grainger, an industrial supplier, paid from the maintenance and operations budget) went to Maintenance Supplies, though its mixed history leaves real room for General Supplies or Cleaning Supplies."
+  },
+  "2025-04-057": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "The payee has 116 earlier payments, all booked to Supplies + Materials - General, and tee shirts for campers fit that account."
+  },
+  "2025-04-117": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 62,
+   "reason": "Plumbing supplies purchased from a goods vendor for the Olmsted Center maintenance shops most commonly book to Maintenance Supplies, though as a new payee it could also go to Supplies + Materials - General."
+  },
+  "2025-06-189": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 78,
+   "reason": "An event service package for silent disco events matches this payee's dominant history in Contractual Services General (66 of 82 payments), though some payments went to rentals and equipment accounts."
+  },
+  "2025-04-016": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 50,
+   "reason": "This is a new construction contractor paid under Capital Contracts, which at Parks most often books to IOTB CONSTRUCTION, though CONSTRUCTION-BUILDINGS is also plausible with no contract purpose to tell them apart."
+  },
+  "2025-06-121": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 96,
+   "reason": "All 137 prior Konica Minolta payments were booked to RENTALS OF MISC.EQUIP, consistent with copier lease charges."
+  },
+  "2025-06-184": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 45,
+   "reason": "Prospect Park Alliance capital contract covering design, construction and CM services has a history split evenly between IOTB construction and IOTB design; a $156K payment leans toward construction, but it is close."
+  },
+  "2025-04-104": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 55,
+   "reason": "A capital contract payment to a construction contractor with no stated purpose most often goes to IOTB construction, though building construction is also plausible for a new payee."
+  },
+  "2025-04-103": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has 790 of 794 prior payments booked to Supplies + Materials - General, and this small office-supply payment fits that pattern."
+  },
+  "2025-04-192": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 93,
+   "reason": "The elevator maintenance and repair contract matches this payee's consistent history, with all 8 earlier payments booked to MAINT & REP GENERAL."
+  },
+  "2025-04-056": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 72,
+   "reason": "Payee history is dominated by MAINTENANCE SUPPLIES (93 of 104), though power tools could plausibly go to EQUIPMENT GENERAL as in 11 earlier payments."
+  },
+  "2025-04-138": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 72,
+   "reason": "A capital contract for building a comfort station is building construction, which matches this payee's most frequent account, though its IOTB history and the chance that park-related work gets booked to IOTB leave real doubt."
+  },
+  "2025-06-039": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has 1136 of 1140 prior payments booked to Supplies + Materials - General, and this small office-supply payment fits that pattern."
+  },
+  "2025-05-005": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 70,
+   "reason": "Most of this payee's 216 prior payments (163) went to Supplies + Materials - General, though a meaningful share went to Maintenance Supplies and others, so this is the likeliest account but not certain."
+  },
+  "2025-06-109": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has 1136 of 1140 prior payments booked to general supplies, and this small office-supply purchase fits that pattern."
+  },
+  "2025-05-032": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from maintenance & operations overwhelmingly (~85%) go to Maintenance Supplies, and this small amount fits a typical supply purchase."
+  },
+  "2025-06-084": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 35,
+   "reason": "A new individual payee with a small $103.98 goods payment under a multimedia equipment contract most plausibly books to general supplies, though equipment or data processing accounts are also possible."
+  },
+  "2025-06-122": {
+   "account": "MAINT & REP MOTOR VEH EQUIP",
+   "confidence": 93,
+   "reason": "All 140 prior payments to this glass vendor were booked to motor vehicle equipment repair (likely auto glass), and this small contract payment fits that pattern."
+  },
+  "2025-05-039": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "Staples payments have gone to SUPPLIES + MATERIALS - GENERAL in 946 of 950 cases, and this small office-supply purchase fits that pattern."
+  },
+  "2025-05-194": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "Staples payments have gone to Supplies + Materials - General in 946 of 950 cases, and this small office-supply purchase fits that pattern."
+  },
+  "2025-05-043": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly (~85%) book to Maintenance Supplies, and this small amount fits a typical supply purchase."
+  },
+  "2025-06-162": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 50,
+   "reason": "Capital contract payment to a tree service contractor with no usable history most likely books to IOTB construction (tree planting/landscape capital work), though building construction or design accounts are possible."
+  },
+  "2025-05-089": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "B & F Electric Motors has 497 of its 592 prior payments booked to Maintenance Supplies, and this small $309.75 Recreation Services purchase with no contract purpose fits that pattern, though about 16% of its history went to Equipment General."
+  },
+  "2025-05-180": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 85% of 5,500 prior payments), though some went to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-05-134": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from the maintenance and operations department have overwhelmingly (about 85%) been booked to Maintenance Supplies, and this small purchase fits that pattern."
+  },
+  "2025-05-190": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 92,
+   "reason": "The contract purpose is explicitly maintenance supplies, and 29 of this payee's 31 prior payments were booked to MAINTENANCE SUPPLIES."
+  },
+  "2025-05-192": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 93,
+   "reason": "The contract purpose names maintenance supplies explicitly, and 29 of this payee's 31 earlier payments were booked to Maintenance Supplies."
+  },
+  "2025-05-133": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly book to Maintenance Supplies (about 85% of 5,500 prior payments), though some go to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-05-068": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 78,
+   "reason": "This payee's history is overwhelmingly IOTB Construction capital contract payments, though the small $1,400.70 amount raises some chance it is a prompt payment interest charge."
+  },
+  "2025-04-185": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 84,
+   "reason": "This is a capital construction contract for a playground, and this payee's history is mostly IOTB Construction, though the small odd amount leaves some chance it is prompt payment interest."
+  },
+  "2025-06-146": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "About 84% of Grainger's 6,076 prior payments were booked to Maintenance Supplies, and this is a Maintenance & Operations department purchase with no contrary purpose given."
+  },
+  "2025-05-162": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 92,
+   "reason": "SID Tool Co (MSC Industrial) is a maintenance-supply vendor, and 177 of its 185 earlier payments were booked to Maintenance Supplies."
+  },
+  "2025-06-009": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 72,
+   "reason": "Grainger payments are overwhelmingly booked to Maintenance Supplies (about 84% of history), though the Design & Engineering department and small amount leave some chance of General Supplies."
+  },
+  "2025-05-086": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 93,
+   "reason": "Capital contract payment to a payee whose 30 prior payments were all booked to IOTB CONSTRUCTION."
+  },
+  "2025-06-164": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 72,
+   "reason": "Herc Rentals is an equipment rental firm and most of its prior payments (71 of 96) went to Rentals of Misc. Equipment, though a meaningful share went to Contractual Services General."
+  },
+  "2025-04-153": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 50,
+   "reason": "The payee's only prior payment was booked to Supplies + Materials - General, though the contract purpose (maintenance, repair, and replacement of oxygen tanks) could also point to Maint & Rep General or Contractual Services, so confidence is moderate."
+  },
+  "2025-05-127": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 93,
+   "reason": "This is a capital construction contract for park work (Bay Breeze Park), and most of the payee's history (37 of 41 payments) went to IOTB CONSTRUCTION; the round $75,000 amount looks like a progress payment rather than interest."
+  },
+  "2025-05-158": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 68,
+   "reason": "Pool chemicals contract and this payee's history is mostly booked to Supplies + Materials - General (20 of 29), though some payments went to Equipment General and Maintenance Supplies."
+  },
+  "2025-04-068": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 86% of history), though a minority went to general supplies, cleaning supplies or equipment."
+  },
+  "2025-06-152": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 45,
+   "reason": "Special inspection services under a capital contract; this payee's history is mixed, but IOTB CONSTRUCTION is its most frequent account, with CONSTRUCTION-BUILDINGS and DESIGN-CONSULTANT-IOTB as plausible alternatives."
+  },
+  "2025-05-145": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 85% of 5,500 prior payments), though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-04-145": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples went to Supplies + Materials - General in 790 of 794 prior payments, and this small office-supply purchase fits that pattern."
+  },
+  "2025-04-073": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 96,
+   "reason": "Canon copier lease payments have almost always (584 of 586) been booked to Rentals of Misc. Equipment, and this small contract payment fits that pattern."
+  },
+  "2025-05-132": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "WW Grainger payments have overwhelmingly gone to Maintenance Supplies (about 85% of 5,500), and this maintenance and operations purchase fits that pattern."
+  },
+  "2025-04-045": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 50,
+   "reason": "Horticulture supplies for volunteer projects (CPART) fit general supplies, though the payee's history is split evenly with maintenance supplies."
+  },
+  "2025-04-075": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "Global Montello is a fuel distributor, and all 206 of its prior payments were booked to Motor Vehicle Fuel."
+  },
+  "2025-05-128": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 93,
+   "reason": "This is a capital construction contract payment for park construction, and the payee's history is predominantly IOTB Construction; the round amount suggests a progress payment rather than prompt payment interest."
+  },
+  "2025-05-013": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 55,
+   "reason": "A.M. Leonard is a horticultural tool supplier whose payments split mostly between Maintenance Supplies (54) and Supplies + Materials General (36), and garden tool kits fit either, so Maintenance Supplies is the modest favorite."
+  },
+  "2025-06-139": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 95,
+   "reason": "A capital playground reconstruction contract payment from a construction payee whose history is overwhelmingly booked to IOTB CONSTRUCTION, and the large amount rules out prompt payment interest."
+  },
+  "2025-06-103": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 72,
+   "reason": "Grainger payments overwhelmingly (~84%) went to Maintenance Supplies, though the Design & Engineering department and tiny amount leave some chance of General Supplies."
+  },
+  "2025-06-065": {
+   "account": "PROMPT PAYMENT INTEREST",
+   "confidence": 45,
+   "reason": "A tiny $1.49 payment on a capital contract to a redacted payee looks like a prompt payment interest charge, though the payee's history leans heavily toward IOTB CONSTRUCTION."
+  },
+  "2025-04-157": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "All 402 prior payments from this recreation-supplies vendor went to SUPPLIES + MATERIALS - GENERAL, and these event-game supplies fit that account."
+  },
+  "2025-04-124": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 50,
+   "reason": "An asbestos testing service under a contract from the Maint & Operations OTPS department fits Contractual Services General, but this payee's history is dominated by prompt payment interest, so the pick is uncertain."
+  },
+  "2025-05-022": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 62,
+   "reason": "Capital contract payment to a contractor whose history is mostly CONSTRUCTION-BUILDINGS (16 of 25), though mixed history with IOTB and other accounts lowers certainty."
+  },
+  "2025-05-115": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 35,
+   "reason": "The payee is redacted, so its mixed history pools many vendors, and a $35 'Others' payment from the maintenance and operations OTPS budget looks more like a small supplies or reimbursement purchase than IOTB construction."
+  },
+  "2025-06-144": {
+   "account": "DESIGN-CONSULTANT-IOTB",
+   "confidence": 88,
+   "reason": "This is an engineering design consultant paid under a capital contract, and all three of the payee's earlier payments were booked to DESIGN-CONSULTANT-IOTB, though DESIGN-CONSULTANT-BUILDINGS remains possible."
+  },
+  "2025-06-062": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 86,
+   "reason": "JP Morgan Chase payments are likely procurement card charges, and about 91% of this payee's 302 prior payments were booked to Supplies + Materials - General."
+  },
+  "2025-04-043": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly (~86%) book to Maintenance Supplies, and this small contract purchase fits that pattern."
+  },
+  "2025-05-184": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 90,
+   "reason": "The payee's septic waste removal contract was booked to MAINT & REP GENERAL in 127 of 133 earlier payments."
+  },
+  "2025-05-070": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 82,
+   "reason": "The payee is a fire and electrical contractor whose payments went to MAINT & REP GENERAL 19 of 20 times, though the small $41.51 amount could be interest or a minor item."
+  },
+  "2025-06-165": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 75,
+   "reason": "Capital contract payment to a payee whose history is predominantly IOTB Construction (10 of 13), though a small amount could be prompt payment interest or another account."
+  },
+  "2025-05-072": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 95,
+   "reason": "All 100 earlier payments from this payee were booked to Maintenance Supplies, and light bulbs for recreation centers are typical maintenance supplies."
+  },
+  "2025-05-021": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 96,
+   "reason": "All 132 prior Konica Minolta payments were booked to equipment rentals (copier leases), and this small contract payment fits that pattern."
+  },
+  "2025-06-190": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 78,
+   "reason": "The event package for silent disco events is an entertainment service, and 66 of this payee's 82 earlier payments were booked to Contractual Services General, though some went to rentals and equipment."
+  },
+  "2025-06-153": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 45,
+   "reason": "This payee's capital construction management payments most often went to IOTB CONSTRUCTION, though its history also includes building construction and design consultant accounts."
+  },
+  "2025-04-031": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 45,
+   "reason": "A capital-contract payment to a new payee with no stated purpose most likely goes to IOTB Construction, the most common capital construction account, though Construction-Buildings and design accounts are plausible alternatives."
+  },
+  "2025-04-172": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has 790 of 794 prior payments booked to Supplies + Materials - General, and this small office-supply charge fits that pattern."
+  },
+  "2025-05-019": {
+   "account": "CAPITAL PURCHASED EQUIPMENT",
+   "confidence": 45,
+   "reason": "Capital-contract purchase of Dell Precision workstations points to capital purchased equipment, though payee history (SBITA, data processing supplies/equipment) mostly maps to accounts not in this chart, so DATA PROCESSING SUPPLIES remains a plausible alternative."
+  },
+  "2025-04-023": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 85,
+   "reason": "JP Morgan Chase (procurement card payments) history is dominated by Supplies + Materials - General (226 of 248), making it the most likely account despite some mixed history."
+  },
+  "2025-04-162": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations have mostly been booked to Maintenance Supplies (4129 of 4821, about 86%), with a smaller share split across general supplies, cleaning supplies and equipment."
+  },
+  "2025-04-088": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 95,
+   "reason": "This is a capital construction payment for a playground reconstruction, and this payee's history is overwhelmingly booked to IOTB CONSTRUCTION."
+  },
+  "2025-04-093": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations were overwhelmingly booked to Maintenance Supplies (about 86% of 4,821 prior payments), and nothing in this small payment points to another account."
+  },
+  "2025-04-067": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 86% of 4,821 prior payments), with some spread to general supplies and cleaning supplies."
+  },
+  "2025-06-053": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 84% of 6,076 prior payments), though its mixed history leaves some chance of General Supplies or Cleaning Supplies."
+  },
+  "2025-04-072": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 62,
+   "reason": "A new party-rental payee supplying tents for a GreenThumb event under a contract most likely books to equipment rentals, though the 'supplies' wording leaves some chance of a supplies account."
+  },
+  "2025-04-005": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 90,
+   "reason": "SID Tool Co (MSC Industrial) payments from Maint & Operations have overwhelmingly (124 of 132) been booked to Maintenance Supplies."
+  },
+  "2025-06-077": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "About 84% of Grainger's 6,076 prior payments were booked to Maintenance Supplies, and a small M&O purchase fits that pattern, though its history is mixed."
+  },
+  "2025-04-196": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 649 prior payments to this payee were booked to Motor Vehicle Fuel, and this small contract payment from Maintenance & Operations fits the same pattern."
+  },
+  "2025-04-195": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 649 prior payments from this payee were booked to Motor Vehicle Fuel, so this payment most likely goes there too."
+  },
+  "2025-06-151": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 95,
+   "reason": "All 118 of the payee's prior payments were booked to Maintenance Supplies, and spray painting supplies for park maintenance fit that account."
+  },
+  "2025-04-193": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations have overwhelmingly been booked to Maintenance Supplies (about 86% of 4,821 prior payments), though a meaningful minority went to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-05-181": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from maintenance & operations go overwhelmingly to Maintenance Supplies (about 85% of 5,500 prior payments), though some went to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-06-180": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 55,
+   "reason": "Most of this payee's history is pest-control services booked to CLEANING SERVICES, but this contract buys herbicide goods for the Natural Resources Group, which fits its 19 earlier supply bookings."
+  },
+  "2025-05-098": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Copier rental continuation from Canon, whose 641 prior payments went almost entirely (639) to Rentals of Misc. Equip."
+  },
+  "2025-04-135": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 88,
+   "reason": "Payee's history is overwhelmingly Maintenance Supplies (48 of 51 payments), and forestry safety apparel bought under a goods contract fits that account."
+  },
+  "2025-06-041": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has 1136 of 1140 prior payments booked to Supplies + Materials - General, and this small office-supply purchase fits that pattern."
+  },
+  "2025-04-092": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "About 86% of Grainger's 4,821 prior payments went to Maintenance Supplies, and a small maintenance-department purchase fits that pattern, though some went to general and cleaning supplies."
+  },
+  "2025-06-024": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 97,
+   "reason": "All 490 prior payments to this payee were booked to Supplies + Materials - General, and this small event-supplies purchase fits that pattern."
+  },
+  "2025-05-147": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from the maintenance and operations department have overwhelmingly (~85%) been booked to Maintenance Supplies, and a small $36.60 purchase fits that pattern."
+  },
+  "2025-05-150": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 750 prior payments to this payee were booked to Motor Vehicle Fuel, and nothing about this payment suggests a different account."
+  },
+  "2025-04-032": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 45,
+   "reason": "Construction management services on a capital contract from this payee have most often been booked to CONSTRUCTION-BUILDINGS, though its history is mixed with DESIGN-CONSULTANT-IOTB and IOTB CONSTRUCTION."
+  },
+  "2025-05-111": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 93,
+   "reason": "Payee's history is overwhelmingly booked to Supplies + Materials - General (170 of 173), and the contract is for recreational supplies."
+  },
+  "2025-04-143": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "Staples has 790 of 794 prior payments booked to Supplies + Materials - General, and this small office-supply purchase fits that pattern."
+  },
+  "2025-06-130": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 88,
+   "reason": "All 11 prior payments to this payee went to Contractual Services General, and this GreenThumb compost training contract fits that pattern, though a training account is a possible alternative."
+  },
+  "2025-06-013": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from the maintenance department are overwhelmingly booked to Maintenance Supplies (about 84% of 6,076 prior payments), though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-06-040": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "Staples payments have gone almost exclusively (1136 of 1140) to Supplies + Materials - General, and this small office-supply-sized payment fits that pattern."
+  },
+  "2025-06-169": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 88,
+   "reason": "Capital contract payment to a construction firm whose history is overwhelmingly IOTB Construction (175 of 190), with the amount too large to look like prompt payment interest."
+  },
+  "2025-05-167": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 95,
+   "reason": "All 21 prior Sherwin-Williams payments were booked to Maintenance Supplies, and a paint contract for the Queens storehouse fits that account."
+  },
+  "2025-06-192": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly (about 84%) book to Maintenance Supplies, and this small $16.04 purchase fits that pattern."
+  },
+  "2025-06-055": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 83,
+   "reason": "This is a discretionary award service contract under the operating (OTPS) budget, and most of City Parks Foundation's prior payments (19 of 24) were booked to Contractual Services General."
+  },
+  "2025-05-027": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 92,
+   "reason": "All 24 earlier payments to this clothing/uniform vendor were booked to Supplies + Materials - General, and nothing about this payment suggests a different account."
+  },
+  "2025-05-001": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 93,
+   "reason": "The recycling services contract matches this payee's consistent history, with all 10 earlier payments booked to Contractual Services General."
+  },
+  "2025-05-135": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from the maintenance department went overwhelmingly (about 85%) to Maintenance Supplies, though some went to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-06-106": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 93,
+   "reason": "SID Tool (MSC Industrial) is an industrial supply vendor whose payments went to Maintenance Supplies in 257 of 265 cases, and this small M&O purchase fits that pattern."
+  },
+  "2025-06-157": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from the maintenance and operations department have overwhelmingly (about 84%) been booked to Maintenance Supplies, though some went to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-04-129": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "All 67 prior payments to this party-supply vendor were booked to Supplies + Materials - General, and this payment for event programming supplies fits that account."
+  },
+  "2025-04-038": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 72,
+   "reason": "Roll-off container contracts for garages are typically rentals of containers, booked to rentals of misc. equipment, though the new payee and goods industry leave some chance of supplies or contractual services coding."
+  },
+  "2025-05-118": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 75,
+   "reason": "Grainger payments overwhelmingly (~85%) go to Maintenance Supplies, though the Design & Engineering department could shift some toward general supplies."
+  },
+  "2025-06-080": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "The payee's history is dominated by MAINTENANCE SUPPLIES (548 of 662 payments), and a small $201 payment from the maintenance and operations department fits that pattern, though EQUIPMENT GENERAL is a real possibility."
+  },
+  "2025-04-152": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from the maintenance and operations department have overwhelmingly gone to Maintenance Supplies (about 86% of 4,821 earlier payments), though some went to general, cleaning or equipment accounts."
+  },
+  "2025-06-199": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 50,
+   "reason": "Capital contract for lead abatement air monitoring at a round $9,450 looks like a principal payment rather than interest, and this payee's capital payments have most often been booked to CONSTRUCTION-BUILDINGS, though its history is mixed."
+  },
+  "2025-05-185": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 93,
+   "reason": "Capital contract payment to a contractor whose 20 prior payments all went to IOTB CONSTRUCTION."
+  },
+  "2025-04-108": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 78,
+   "reason": "Grainger payments are overwhelmingly booked to Maintenance Supplies (about 86% of history), though the Design & Engineering department and the tiny amount leave some chance of General Supplies."
+  },
+  "2025-04-158": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "All 402 prior payments to S&S Worldwide went to Supplies + Materials - General, and this purchase of recreation event game supplies fits that account."
+  },
+  "2025-06-194": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Call-A-Head is a portable toilet rental vendor whose 917 prior payments were all booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-04-047": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "A.M. Leonard is a horticultural/nursery supplies vendor, and 51 of its 60 prior payments were booked to Maintenance Supplies, which fits this nursery supplies contract for the GNPC team."
+  },
+  "2025-04-079": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "An office supplies blanket order from a payee whose 17 earlier payments all went to Supplies + Materials - General."
+  },
+  "2025-05-187": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 72,
+   "reason": "This is a capital construction contract for reconstructing park electrical systems, and the payee's history is mostly IOTB Construction (6 of 7), though the small $250 amount carries some chance of a prompt payment interest or other minor booking."
+  },
+  "2025-06-133": {
+   "account": "TRAINING PRGM CITY EMPLOYEES",
+   "confidence": 85,
+   "reason": "The contract purpose is technical certification training (Niagara4) for staff, which fits the city employee training program account, though this is a new payee with no history."
+  },
+  "2025-05-007": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 55,
+   "reason": "Translation services are a contractual service and this payee's history leans slightly toward Contractual Services General, though a large share went to Maint & Rep General."
+  },
+  "2025-05-010": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 55,
+   "reason": "A new joint-venture construction contractor paid under Capital Contracts most likely matches infrastructure (IOTB) construction work, though building construction or prompt payment interest are also possible."
+  },
+  "2025-04-183": {
+   "account": "DESIGN-CONSULTANT-IOTB",
+   "confidence": 86,
+   "reason": "Engineering consultant on a capital contract whose history is overwhelmingly DESIGN-CONSULTANT-IOTB (49 of 53), though Candela Structures are buildings, which leaves some chance of DESIGN-CONSULTANT-BUILDINGS or prompt payment interest."
+  },
+  "2025-06-064": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 55,
+   "reason": "Spending type is Capital Contracts, and IOTB Construction is this redacted payee's most common account (112 of 186 earlier payments), though the small amount and mixed history leave real uncertainty."
+  },
+  "2025-05-061": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 68,
+   "reason": "This is a capital-contract payment to a construction contractor whose history is mostly IOTB Construction, though the small amount and no stated purpose leave a real chance it is prompt payment interest, which took 6 of the payee's 16 earlier payments."
+  },
+  "2025-06-047": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations have overwhelmingly (about 84%) been booked to Maintenance Supplies, though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-04-087": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 88,
+   "reason": "Payee's history is dominated by MAINTENANCE SUPPLIES (174 of 190), and the small M&O OTPS purchase fits that pattern."
+  },
+  "2025-06-117": {
+   "account": "CLEANING SERVICES",
+   "confidence": 90,
+   "reason": "This pest control contractor has 251 of its 270 prior payments booked to Cleaning Services, and a contract payment for its services fits that account."
+  },
+  "2025-04-022": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 86,
+   "reason": "JP Morgan Chase payments (likely procurement card) were overwhelmingly booked to Supplies + Materials - General (226 of 248), with only small shares elsewhere."
+  },
+  "2025-04-148": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "About 86% of Grainger's 4,821 prior payments from this maintenance department went to Maintenance Supplies, and a small $52.80 contract purchase fits that pattern, though some went to general supplies or cleaning supplies."
+  },
+  "2025-06-001": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 92,
+   "reason": "Septic tank waste removal contract and the payee's history is overwhelmingly booked to MAINT & REP GENERAL (140 of 146 payments)."
+  },
+  "2025-05-172": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 85% of 5,500 prior payments), though some go to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-06-078": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "Grainger payments from Maint & Operations have overwhelmingly (about 84%) been booked to Maintenance Supplies, though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-05-033": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 90,
+   "reason": "All 11 prior payments to this payee were booked to Rentals of Misc. Equipment, and nothing in this payment suggests a different account."
+  },
+  "2025-04-139": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 88,
+   "reason": "This is a capital contract payment to a concrete contractor whose history is dominated by IOTB Construction (56 of 61), and the amount is not typical of a prompt payment interest charge."
+  },
+  "2025-05-046": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 96,
+   "reason": "Call-A-Head is a portable toilet rental vendor, and all 768 of its prior payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-04-100": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples payments were booked to Supplies + Materials - General in 790 of 794 prior cases, and this small office-supply purchase fits that pattern."
+  },
+  "2025-04-156": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "This payee's 402 earlier payments all went to Supplies + Materials - General, and recreation event game supplies fit that account."
+  },
+  "2025-05-082": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "About 85% of Grainger's 5,500 prior payments went to Maintenance Supplies, and a small Maint & Operations purchase fits that pattern, though its mixed history leaves some risk."
+  },
+  "2025-06-070": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 88,
+   "reason": "Capital construction contract for park pathway reconstruction (infrastructure other than buildings), and the payee's history is predominantly IOTB Construction, though the odd non-round amount leaves some chance of prompt payment interest."
+  },
+  "2025-05-074": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "Staples payments have gone almost entirely (946 of 950) to general supplies and materials, and this small office-supply charge fits that pattern."
+  },
+  "2025-06-092": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "All 57 earlier payments to this uniform vendor under the same uniforms contract were booked to Supplies + Materials - General."
+  },
+  "2025-06-073": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly book to Maintenance Supplies (about 84% of 6,076 prior payments), though some go to general supplies or cleaning supplies."
+  },
+  "2025-06-128": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 52,
+   "reason": "Translation services are best described as a general contractual service, though the payee's history is split nearly evenly with MAINT & REP GENERAL, so the pick is uncertain."
+  },
+  "2025-05-110": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 93,
+   "reason": "This payee's history is overwhelmingly booked to Supplies + Materials - General (170 of 173 payments), and the contract is for recreational supplies, so it fits that account."
+  },
+  "2025-04-063": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "About 86% of Grainger's 4,821 prior payments went to Maintenance Supplies, and this small M&O purchase fits that pattern, though general and cleaning supplies remain possible."
+  },
+  "2025-06-179": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from the maintenance & operations budget are overwhelmingly booked to Maintenance Supplies (about 84% of 6,076 prior payments), though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-04-130": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 84,
+   "reason": "Capital contract payment to a paving contractor whose history is dominated by IOTB Construction (51 of 59), though occasional prompt payment interest postings leave some risk."
+  },
+  "2025-05-041": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 85% of 5,500 prior payments), though some history goes to general supplies and cleaning supplies."
+  },
+  "2025-05-165": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 95,
+   "reason": "All 21 prior Sherwin-Williams payments were booked to Maintenance Supplies, and paint for the storehouse fits that account."
+  },
+  "2025-04-001": {
+   "account": "MAINT & REP MOTOR VEH EQUIP",
+   "confidence": 95,
+   "reason": "All 112 prior payments to this auto glass vendor were booked to MAINT & REP MOTOR VEH EQUIP, and this small maintenance payment fits that pattern."
+  },
+  "2025-04-027": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 55,
+   "reason": "A paint supplier providing supplies for Brooklyn Ops maintenance fits Maintenance Supplies, but the payee's history is split evenly with Supplies + Materials - General."
+  },
+  "2025-04-046": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "A.M. Leonard supplies horticultural and nursery goods, and 51 of its 60 prior payments were booked to Maintenance Supplies, though 9 went to Supplies + Materials - General."
+  },
+  "2025-04-120": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 88,
+   "reason": "Veratics' history is dominated by Maintenance Supplies (174 of 190 payments), and this small payment from the maintenance and operations department fits that pattern."
+  },
+  "2025-06-129": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 88,
+   "reason": "This is a capital construction payment for an HVAC system at a recreation center, and the payee's non-interest payments have all been booked to CONSTRUCTION-BUILDINGS."
+  },
+  "2025-05-160": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 35,
+   "reason": "This EDC staff fee on the Queensway capital project fits a payee with mixed history, and CONSTRUCTION-BUILDINGS is the most common account, though IOTB construction or design accounts are also plausible for a park project."
+  },
+  "2025-06-085": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 88,
+   "reason": "Cassone Leasing supplies leased ground-level storage containers, and 39 of this payee's 44 prior payments were booked to rentals of misc. equipment."
+  },
+  "2025-06-021": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "All 490 prior payments from this recreation-supply vendor went to Supplies + Materials - General, and this event-supplies purchase fits that account."
+  },
+  "2025-04-114": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 83,
+   "reason": "Grainger payments from Maintenance & Operations have overwhelmingly (about 86%) been booked to Maintenance Supplies, and this small contract purchase fits that pattern."
+  },
+  "2025-04-059": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "All 116 prior payments from this payee went to Supplies + Materials - General, and the purpose (t-shirts for campers and staff) fits that account."
+  },
+  "2025-04-154": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 95,
+   "reason": "This capital construction contract is for a playground, and all 11 earlier payments to this payee were booked to IOTB CONSTRUCTION."
+  },
+  "2025-05-059": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "Global Montello is a fuel supplier whose 229 prior payments were all booked to Motor Vehicle Fuel."
+  },
+  "2025-06-147": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 84% of its history), though some go to general supplies or cleaning supplies."
+  },
+  "2025-04-111": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly (~86%) book to Maintenance Supplies, with a minority split across general supplies, cleaning supplies and equipment."
+  },
+  "2025-04-069": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "The payee's 116 earlier payments all went to Supplies + Materials - General, and soccer uniforms are general supplies."
+  },
+  "2025-06-137": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 96,
+   "reason": "Paint purchases from Sherwin-Williams under a paint supply contract, and all 35 prior payments from this payee were booked to Maintenance Supplies."
+  },
+  "2025-05-057": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 88,
+   "reason": "This is a rental continuation for an office trailer, and 31 of the payee's 36 earlier payments were booked to rentals of misc. equipment."
+  },
+  "2025-04-198": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 45,
+   "reason": "The payment comes from the expense (OTPS) maintenance and operations budget rather than a capital one, and this payee's two non-interest expense-side payments went to Contractual Services General, though its history is mostly capital construction accounts."
+  },
+  "2025-06-045": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly (~84%) booked to Maintenance Supplies, though some go to general supplies or cleaning supplies."
+  },
+  "2025-05-049": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Call-A-Head is a portable toilet rental vendor, and all 768 of its prior payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-06-012": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 78,
+   "reason": "Grainger payments overwhelmingly (~84%) book to Maintenance Supplies, though the Design & Engineering department and mixed history leave some chance of General Supplies or Equipment."
+  },
+  "2025-04-096": {
+   "account": "DATA PROCESSING SUPPLIES",
+   "confidence": 82,
+   "reason": "Restocking IT inventory supplies from an IT vendor whose history is mostly Data Processing Supplies (14 of 18), with some telecom equipment as the alternative."
+  },
+  "2025-04-190": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 72,
+   "reason": "Hand tools from a hardware vendor whose history is dominated by MAINTENANCE SUPPLIES (141 of 186 payments), though the stewardship toolkit purpose could plausibly be booked to SUPPLIES + MATERIALS - GENERAL."
+  },
+  "2025-04-163": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from maintenance & operations are overwhelmingly booked to Maintenance Supplies (about 86% of 4,821 prior payments), though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-06-108": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 97,
+   "reason": "Staples has 1136 of its 1140 prior payments booked to Supplies + Materials - General, and this small office-supply payment fits that pattern."
+  },
+  "2025-04-165": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly book to Maintenance Supplies (about 86% of 4,821 prior payments), and a small $31 purchase fits that pattern."
+  },
+  "2025-05-056": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "The contract is a Canon machine rental, and this payee's history went almost entirely to RENTALS OF MISC.EQUIP (639 of 641 payments)."
+  },
+  "2025-05-028": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 92,
+   "reason": "SID Tool (MSC Industrial) payments from Maint & Operations have overwhelmingly been booked to Maintenance Supplies (177 of 185)."
+  },
+  "2025-06-071": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations were booked mostly to Maintenance Supplies (about 84% of 6,076 prior payments), though some went to General Supplies, Cleaning Supplies and Equipment General."
+  },
+  "2025-06-015": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 820 of this payee's prior payments were booked to Motor Vehicle Fuel, and this payment fits that pattern."
+  },
+  "2025-06-008": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations have overwhelmingly (about 84%) been booked to Maintenance Supplies, though some went to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-05-144": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 92,
+   "reason": "SID Tool Co (MSC Industrial) is an industrial supply vendor whose payments went to Maintenance Supplies 177 of 185 times, and this small maintenance-department purchase fits that pattern."
+  },
+  "2025-04-167": {
+   "account": "DESIGN-CONSULTANT-IOTB",
+   "confidence": 55,
+   "reason": "This is a capital contract payment, and the payee's history leans toward DESIGN-CONSULTANT-IOTB (4 of 6 payments), though 2 went to CONSTRUCTION-BUILDINGS and there is no contract purpose to separate the two."
+  },
+  "2025-05-091": {
+   "account": "EQUIPMENT GENERAL",
+   "confidence": 40,
+   "reason": "This is a goods purchase of wireless microphones for the Ocean Breeze complex, and that small equipment buy most likely goes to Equipment General, though Supplies + Materials - General is plausible and there is no payee history to confirm."
+  },
+  "2025-04-170": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples payments have been booked to Supplies + Materials - General in 790 of 794 prior cases, and this small office-supply payment fits that pattern."
+  },
+  "2025-05-157": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 88,
+   "reason": "All 14 earlier capital-contract payments to Grace Industries, a heavy civil contractor, were booked to IOTB CONSTRUCTION, and this payment is again a capital contract payment; the small amount leaves some room for prompt payment interest or another account."
+  },
+  "2025-05-036": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 96,
+   "reason": "Call-A-Head is a portable toilet rental vendor, and all 768 of its prior payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-04-052": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "The payee's 67 prior payments all went to Supplies + Materials - General, and arts and crafts supplies for rec events fit that account."
+  },
+  "2025-06-126": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from maintenance & operations overwhelmingly (~84%) go to Maintenance Supplies, with some spread to general supplies and cleaning supplies."
+  },
+  "2025-04-125": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 88,
+   "reason": "Veratics' payments have overwhelmingly gone to Maintenance Supplies (174 of 190), and this is a small maintenance-department purchase, though a minority of its history went to general supplies."
+  },
+  "2025-04-018": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 649 earlier payments from this fuel supplier were booked to Motor Vehicle Fuel, and this routine contract payment fits that same pattern."
+  },
+  "2025-06-197": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 72,
+   "reason": "Herc Rentals is an equipment rental company, and most of its past payments (71 of 96) were booked to rentals of misc. equipment, though a sizable minority went to contractual services."
+  },
+  "2025-06-116": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 88,
+   "reason": "All 60 of the payee's prior payments (Awisco is a welding and industrial gas supplier) went to SUPPLIES + MATERIALS - GENERAL, though the tiny $6 amount could be prompt payment interest or a small cylinder rental charge."
+  },
+  "2025-05-166": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 95,
+   "reason": "Paint for the storehouse matches the payee's consistent history, with all 21 prior payments booked to Maintenance Supplies."
+  },
+  "2025-04-082": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 97,
+   "reason": "All 402 prior payments from this arts-and-crafts supplier went to Supplies + Materials - General, and this payment is for recreation craft supplies."
+  },
+  "2025-06-088": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 94,
+   "reason": "All 53 prior payments to this greenhouse supplier went to Supplies + Materials - General, and a seed and plant purchase fits that account."
+  },
+  "2025-06-168": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 95,
+   "reason": "All 22 prior payments from this payee under a woody debris disposal service contract were booked to Contractual Services General."
+  },
+  "2025-05-011": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has booked 946 of its 950 prior payments to general supplies, and this small admin-office purchase fits that pattern."
+  },
+  "2025-04-112": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 75,
+   "reason": "Grainger payments overwhelmingly go to Maintenance Supplies (~86% of history), though the Design & Engineering department and small amount leave some chance of General Supplies."
+  },
+  "2025-06-163": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "Global Montello is a fuel supplier, and all 249 of its earlier payments were booked to Motor Vehicle Fuel."
+  },
+  "2025-05-151": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 72,
+   "reason": "This is a capital construction supervision contract, and most of Arcadis's history is booked to IOTB Construction, though some payments went to Construction-Buildings and Contractual Services General."
+  },
+  "2025-05-112": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 750 of this payee's earlier payments were booked to Motor Vehicle Fuel, and this payment fits that pattern."
+  },
+  "2025-06-025": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "All 490 earlier payments to S&S Worldwide went to Supplies + Materials - General, and this event supplies purchase fits that account."
+  },
+  "2025-06-173": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 95,
+   "reason": "All 39 prior payments to this event entertainment payee were booked to Contractual Services General, and this payment is for the same kind of event entertainment service."
+  },
+  "2025-06-076": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 84% of its history), though some go to general or cleaning supplies."
+  },
+  "2025-05-066": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 86,
+   "reason": "Veratics has booked about 90% of its 225 prior payments to Maintenance Supplies, and this small Maint & Operations payment fits that pattern, though the 18 payments to General Supplies leave some doubt."
+  },
+  "2025-05-018": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Call-A-Head provides portable toilet rentals, and all 768 of this payee's prior payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-05-016": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 95,
+   "reason": "All 750 of this payee's earlier payments were booked to motor vehicle fuel, and this payment fits that pattern."
+  },
+  "2025-06-011": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly book to Maintenance Supplies (about 84% of its 6,076 prior payments), and this small amount fits a routine supply purchase."
+  },
+  "2025-05-038": {
+   "account": "CONSTRUCTION-BUILDINGS",
+   "confidence": 62,
+   "reason": "This is a capital contracts payment to a contractor whose history is mostly CONSTRUCTION-BUILDINGS (16 of 25), though the mixed history and the round-ish small amount (which could be interest or remediation) temper confidence."
+  },
+  "2025-06-178": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 86,
+   "reason": "Gophersport athletic supplies for a rec center, at a small amount, fit this payee's dominant history in SUPPLIES + MATERIALS - GENERAL (85 of 99 payments), though some earlier payments went to EQUIPMENT GENERAL."
+  },
+  "2025-06-018": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 66,
+   "reason": "Forestry Suppliers is mostly booked to Supplies + Materials - General (97 of 141), and natural-areas supplies fit that account, though Maintenance Supplies is a real alternative."
+  },
+  "2025-04-188": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 94,
+   "reason": "The contract is a blanket order for veterinary and horse health supplies, and all 16 of this payee's earlier payments were booked to Supplies + Materials - General."
+  },
+  "2025-06-113": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "All 217 prior payments to this payee went to Supplies + Materials - General, and pool-season wristbands are general supplies."
+  },
+  "2025-06-195": {
+   "account": "PROMPT PAYMENT INTEREST",
+   "confidence": 45,
+   "reason": "A small contract payment with no stated purpose from a tree-service vendor whose prior payments carry no account, issued at fiscal year-end, looks like a prompt payment interest charge, though tree work under contractual services is also plausible."
+  },
+  "2025-04-194": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 86% of history), and a small $58.80 purchase fits that pattern."
+  },
+  "2025-05-141": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 65,
+   "reason": "Forestry field supplies from a goods vendor whose history is mostly booked to Supplies + Materials - General (80 of 118), though a meaningful share went to Maintenance Supplies."
+  },
+  "2025-04-110": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from the maintenance and operations department overwhelmingly book to Maintenance Supplies (about 86% of its history), though some go to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-05-009": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 96,
+   "reason": "Call-A-Head rents portable toilets, and all 768 of this payee's earlier payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-06-068": {
+   "account": "FUEL OIL",
+   "confidence": 96,
+   "reason": "Sprague is a fuel oil supplier and all 568 of its prior payments were booked to FUEL OIL."
+  },
+  "2025-05-034": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 88,
+   "reason": "All 57 of this welding-supply vendor's earlier payments went to SUPPLIES + MATERIALS - GENERAL, though a $6 contract payment could be a small fee or interest item."
+  },
+  "2025-06-196": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 93,
+   "reason": "This is a large capital-contract payment for street tree planting from a payee whose principal payments have consistently gone to IOTB CONSTRUCTION, and the amount is not an interest-sized payment."
+  },
+  "2025-06-060": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 72,
+   "reason": "This landscaping contractor's capital contract payments mostly went to IOTB CONSTRUCTION (112 of 143), but the small $657.84 amount could be prompt payment interest, which took the other 31."
+  },
+  "2025-04-025": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 83,
+   "reason": "Grainger payments from Maint & Operations were overwhelmingly (~86%) booked to Maintenance Supplies, and a small $175 order fits that pattern, though some went to general supplies or cleaning supplies."
+  },
+  "2025-04-142": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 90,
+   "reason": "SID Tool Co (MSC Industrial) is an industrial supplier whose payments overwhelmingly went to Maintenance Supplies (124 of 132), and this small M&O purchase fits that pattern."
+  },
+  "2025-05-037": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 55,
+   "reason": "Field equipment and accessories purchase from a goods vendor whose history is split mostly between Supplies + Materials - General (102) and Maintenance Supplies (81), favoring the former."
+  },
+  "2025-06-112": {
+   "account": "CONTRACTUAL SERVICES GENERAL",
+   "confidence": 55,
+   "reason": "Translation services under a contract fit contractual services, though the payee's history is split almost evenly with MAINT & REP GENERAL, so certainty is limited."
+  },
+  "2025-05-116": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 70,
+   "reason": "Paint for basketball court upkeep is a maintenance material, but with no payee history the $50 contract payment could alternatively be booked to general supplies or to prompt payment interest."
+  },
+  "2025-06-161": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 52,
+   "reason": "This is a capital construction management payment, and the payee's history splits mainly between IOTB Construction (42) and Construction-Buildings (32), so IOTB is the more likely pick but far from certain."
+  },
+  "2025-06-007": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from maintenance & operations are overwhelmingly booked to Maintenance Supplies (about 84% of 6,076 prior payments), though some history went to general supplies, cleaning supplies, and equipment."
+  },
+  "2025-05-052": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly book to Maintenance Supplies (about 85% of 5,500 prior payments), though some go to general supplies, cleaning supplies or equipment."
+  },
+  "2025-06-160": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Copier rental contract and the payee's history is almost entirely (706 of 708) booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-05-195": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "Staples has 946 of 950 prior payments booked to Supplies + Materials - General, and this small office-supply contract payment fits that pattern."
+  },
+  "2025-05-198": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples payments went to Supplies + Materials - General in 946 of 950 prior cases, and this small office-supply purchase fits that pattern."
+  },
+  "2025-05-002": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 96,
+   "reason": "An elevator maintenance and repair contract whose payee booked all 36 earlier payments to MAINT & REP GENERAL."
+  },
+  "2025-05-097": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "The contract is a copier rental continuation, and 639 of this payee's 641 earlier payments were booked to Rentals of Misc. Equipment."
+  },
+  "2025-06-038": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 93,
+   "reason": "The contract purpose is maintenance supplies, and 39 of this payee's 41 prior payments were booked to Maintenance Supplies."
+  },
+  "2025-05-099": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "The contract is a copier rental continuation, and 639 of this payee's 641 prior payments were booked to Rentals of Misc. Equip."
+  },
+  "2025-04-089": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly (~86%) book to Maintenance Supplies, though some go to general supplies or cleaning supplies."
+  },
+  "2025-04-080": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 97,
+   "reason": "Payee's 402 prior payments all went to Supplies + Materials - General, and arts and craft supplies for recreation fit that account."
+  },
+  "2025-04-146": {
+   "account": "EQUIPMENT GENERAL",
+   "confidence": 85,
+   "reason": "The payee's five earlier payments all went to EQUIPMENT GENERAL, and umbrellas with bases for the Cool Pool project fit that account, though supplies accounts are a plausible alternative."
+  },
+  "2025-06-036": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 820 prior payments to this fuel supplier were booked to Motor Vehicle Fuel, and this routine contract payment fits that pattern."
+  },
+  "2025-04-132": {
+   "account": "MOTOR VEHICLE FUEL",
+   "confidence": 96,
+   "reason": "All 649 prior payments from this oil company were booked to MOTOR VEHICLE FUEL, and this routine contract payment fits that pattern."
+  },
+  "2025-04-090": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from Maintenance & Operations have overwhelmingly (~86%) been booked to Maintenance Supplies, though some went to general supplies, cleaning supplies, or equipment."
+  },
+  "2025-06-094": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 84% of 6,076), though its history is mixed across general supplies, cleaning supplies and equipment."
+  },
+  "2025-06-081": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 40,
+   "reason": "Skate parks are improvements other than buildings, so a capital contract payment to NYCEDC is most likely IOTB construction, though this payee's history is mixed with IOTB design and building accounts."
+  },
+  "2025-06-050": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 95,
+   "reason": "Staples office-supply payments are almost always booked to Supplies + Materials - General (1136 of 1140), and this small $2.46 payment matches that pattern."
+  },
+  "2025-06-156": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from the maintenance & operations department overwhelmingly (~84%) go to Maintenance Supplies, though some of its history is split across general supplies and cleaning supplies."
+  },
+  "2025-04-137": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 88,
+   "reason": "The payee's history is dominated by Maintenance Supplies (48 of 51 payments), and forestry safety apparel under an M&O contract fits that account."
+  },
+  "2025-05-023": {
+   "account": "FUEL OIL",
+   "confidence": 96,
+   "reason": "Sprague is a fuel supplier, and all 518 of its earlier payments were booked to FUEL OIL."
+  },
+  "2025-06-027": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples has 1136 of 1140 prior payments booked to Supplies + Materials - General, and this small office-supply purchase fits that pattern."
+  },
+  "2025-04-008": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 90,
+   "reason": "SID Tool (MSC Industrial) has 124 of 132 prior payments booked to Maintenance Supplies, and this small maintenance-department purchase fits that pattern."
+  },
+  "2025-04-077": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 60,
+   "reason": "Hill International's capital construction management payments have mostly been booked to IOTB CONSTRUCTION (23 of 36), though a meaningful share went to DESIGN-CONSULTANT-IOTB."
+  },
+  "2025-06-185": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maint & Operations are overwhelmingly booked to Maintenance Supplies (about 84% of 6076 prior payments), though some went to general supplies, cleaning supplies and equipment."
+  },
+  "2025-04-078": {
+   "account": "DESIGN-CONSULTANT-IOTB",
+   "confidence": 88,
+   "reason": "Engineering design services for a park capital project from a payee whose history is overwhelmingly DESIGN-CONSULTANT-IOTB, though the small amount leaves some chance of prompt payment interest."
+  },
+  "2025-06-095": {
+   "account": "PROMPT PAYMENT INTEREST",
+   "confidence": 55,
+   "reason": "A tiny $5.88 contract payment to Grainger with no purpose looks like a prompt payment interest charge rather than a supply purchase, though Grainger's history is dominated by maintenance supplies (84%), which remains the main alternative."
+  },
+  "2025-06-028": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 96,
+   "reason": "Staples was booked to Supplies + Materials - General in 1136 of 1140 prior payments, and this small office-supply charge fits that pattern."
+  },
+  "2025-06-135": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 96,
+   "reason": "This is a capital construction contract for pier work, and all 20 of this payee's earlier payments were booked to IOTB CONSTRUCTION."
+  },
+  "2025-06-043": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 84% of history), though some go to general supplies or cleaning supplies."
+  },
+  "2025-05-031": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from the maintenance and operations department are overwhelmingly booked to Maintenance Supplies (about 85% of 5,500 prior payments), though some went to general supplies and cleaning supplies."
+  },
+  "2025-04-123": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 84,
+   "reason": "All 21 prior payments to this payee on this capital comfort station reconstruction contract were booked to IOTB CONSTRUCTION, though the small amount leaves some chance it is prompt payment interest."
+  },
+  "2025-05-140": {
+   "account": "SUPPLIES + MATERIALS - GENERAL",
+   "confidence": 66,
+   "reason": "Field supplies purchase from a goods vendor whose history is mostly SUPPLIES + MATERIALS - GENERAL (80 of 118), with MAINTENANCE SUPPLIES the main alternative."
+  },
+  "2025-05-030": {
+   "account": "SUPPLEMENTAL EMPLOYEE WELF BEN",
+   "confidence": 97,
+   "reason": "A union security benefit fund payment, consistent with this payee's 24 prior payments all booked to supplemental employee welfare benefits."
+  },
+  "2025-06-191": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maint & Operations are overwhelmingly booked to Maintenance Supplies (about 84% of history), though some go to general or cleaning supplies."
+  },
+  "2025-05-108": {
+   "account": "DESIGN-CONSULTANT-IOTB",
+   "confidence": 40,
+   "reason": "Capital contract for environmental engineering consulting suggests a design-consultant capital account, though payee history is mixed and dominated by Contractual Services General, which may reflect expense-funded work."
+  },
+  "2025-06-003": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 95,
+   "reason": "Paint supplies for pool preparation are maintenance supplies, and all 118 prior payments to this payee were booked to MAINTENANCE SUPPLIES."
+  },
+  "2025-06-159": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 97,
+   "reason": "Call-A-Head is a portable toilet rental vendor, and all 917 of its prior payments were booked to RENTALS OF MISC.EQUIP."
+  },
+  "2025-06-101": {
+   "account": "RENTALS OF MISC.EQUIP",
+   "confidence": 95,
+   "reason": "BlueTriton (water cooler/bottled water) payments were booked to Rentals of Misc. Equip in 109 of 111 prior cases, consistent with water cooler rental."
+  },
+  "2025-06-145": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 82,
+   "reason": "Grainger payments from Maintenance & Operations overwhelmingly (~84%) book to Maintenance Supplies, with some spread to general supplies and cleaning supplies."
+  },
+  "2025-04-184": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 35,
+   "reason": "This is a new marine-goods payee with a small $249 charge against a trailer contract, which suggests a part or accessory rather than the trailer itself, so maintenance supplies is the most likely account, though equipment or general supplies are plausible alternatives."
+  },
+  "2025-06-099": {
+   "account": "IOTB CONSTRUCTION",
+   "confidence": 93,
+   "reason": "Capital construction contract for a park pedestrian ramp, and this payee's history is overwhelmingly booked to IOTB Construction (37 of 39)."
+  },
+  "2025-06-155": {
+   "account": "MAINT & REP GENERAL",
+   "confidence": 95,
+   "reason": "All 75 prior payments to this elevator maintenance contractor were booked to MAINT & REP GENERAL, and this payment matches the same contract purpose."
+  },
+  "2025-06-140": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 80,
+   "reason": "Grainger payments from Maintenance & Operations are overwhelmingly booked to Maintenance Supplies (about 84% of 6,076 prior payments), though mixed history with general supplies and cleaning supplies limits certainty."
+  },
+  "2025-06-149": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 95,
+   "reason": "All 118 prior payments from this goods payee were booked to Maintenance Supplies, and spray painting supplies for maintenance operations fit that account."
+  },
+  "2025-04-094": {
+   "account": "MAINTENANCE SUPPLIES",
+   "confidence": 84,
+   "reason": "Grainger payments from maintenance & operations overwhelmingly (~86%) go to Maintenance Supplies, with some spread to general supplies and cleaning supplies."
+  }
+ }
+}
